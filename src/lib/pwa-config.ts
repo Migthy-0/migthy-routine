@@ -2,8 +2,8 @@
 export const THEME_COLOR = '#0e1116';
 
 export const manifest = {
-  name: 'Hevy Routine — Mi propio Hevy',
-  short_name: 'Hevy Routine',
+  name: 'Gym Routine — Rutina de entrenamiento',
+  short_name: 'Gym Routine',
   lang: 'es',
   start_url: '/',
   scope: '/',

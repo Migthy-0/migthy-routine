@@ -57,7 +57,7 @@ def extract_catalog() -> list[dict]:
             rows.append([cells.get(j, "") for j in range(max(cells) + 1)])
 
     header, *data = rows
-    assert header[:4] == ["Grupo muscular", "Ejercicio (nombre en Hevy)", "Equipo", "Cómo buscarlo en Hevy"], header
+    assert header[:4] == ["Grupo muscular", "Ejercicio (nombre en el catálogo)", "Equipo", "Cómo buscarlo en el catálogo"], header
     catalog = []
     for group, name, equipment, terms, url in data:
         assert name and url.startswith("https://"), (name, url)

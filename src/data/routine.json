@@ -7,7 +7,7 @@
     "intro": "Lunes a viernes, con cargas calibradas para los tres atletas. Semana 1 se arranca con el número de abajo de cada rango.",
     "pageTitle": "Rutina Recomp · 5 días — Cesar, Mau y Clau",
     "description": "Bloque de recomposición de 4 semanas, 5 días (lunes a viernes), con cargas calibradas para Cesar, Mau y Clau.",
-    "footer": "Hevy Gym Routine Architect · Bloque de recomposición de 4 semanas · Lunes a viernes · Cesar, Mau y Clau."
+    "footer": "Gym Routine · Bloque de recomposición de 4 semanas · Lunes a viernes · Cesar, Mau y Clau."
   },
   "athletes": [
     {
@@ -62,7 +62,7 @@
       {
         "heading": "Regla del Mes — progresión",
         "bullets": [
-          "**Semana 1:** no es para buscar récords, es para encontrar tu número real. Deja 2 repeticiones en reserva en la primera sesión y anota la carga en Hevy.",
+          "**Semana 1:** no es para buscar récords, es para encontrar tu número real. Deja 2 repeticiones en reserva en la primera sesión y anota la carga en tu registro.",
           "**Semanas 2–3:** misma carga, sube reps hasta el tope del rango. Si el tope se siente fácil, ahí sí sube peso.",
           "**Semana 4:** consolida la carga nueva. Si alguien llega golpeado o con mala noche, se baja una serie — no se fuerza el peso.",
           "**Mau:** dominadas con peso corporal; si no llega a 6 repeticiones limpias, usa asistencia de −40 lb y bájala cuando logre 6 limpias en todas las series. Sentadilla y prensa: sube 10 lb cuando complete el tope de repeticiones en las cuatro series.",
@@ -75,7 +75,7 @@
         "bullets": [
           "**Calentamiento:** antes del primer ejercicio, dos series ligeras (cerca del 50% y 70% de la carga de trabajo). Sirven para llegar fresco, no para cansarse.",
           "**Dolor:** si aparece un dolor agudo, punzante o en una articulación, para la serie y pasa a la alternativa. El ardor normal del músculo no es motivo para parar.",
-          "**Estación ocupada:** usa la alternativa listada en el ejercicio. No cambies por un ejercicio que no esté en el catálogo de Hevy."
+          "**Estación ocupada:** usa la alternativa listada en el ejercicio. No cambies por un ejercicio que no esté en el catálogo de ejercicios."
         ]
       },
       {
@@ -95,7 +95,7 @@
       {
         "heading": "Plan B cuando la estación está ocupada",
         "paragraphs": [
-          "Cada ejercicio trae su alternativa biomecánica ya cargada en la app: mismo patrón, otra estación. Si la alternativa tampoco está libre, se salta la serie y se recupera al final — nunca se cambia por un ejercicio que no esté en el catálogo de Hevy."
+          "Cada ejercicio trae su alternativa biomecánica ya cargada en la app: mismo patrón, otra estación. Si la alternativa tampoco está libre, se salta la serie y se recupera al final — nunca se cambia por un ejercicio que no esté en el catálogo de ejercicios."
         ]
       }
     ]

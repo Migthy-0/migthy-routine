@@ -28,7 +28,7 @@ describe('CatalogBrowser', () => {
     expect(img.getAttribute('loading')).toBe('lazy');
     expect(img.getAttribute('alt')).toBe(`Ejemplo de ${items[0].name}`);
     expect(img.getAttribute('width')).toBe('264');
-    expect(within(cards()[0] as HTMLElement).getByText(`Cómo buscarlo en Hevy: ${items[0].searchTerms}`)).toBeTruthy();
+    expect(within(cards()[0] as HTMLElement).getByText(`Términos de búsqueda: ${items[0].searchTerms}`)).toBeTruthy();
   });
 
   it('typing narrows results, updates count and the URL', () => {
@@ -70,7 +70,7 @@ describe('CatalogBrowser', () => {
     expect([...cards()].every((c) => /curl/i.test(c.textContent!))).toBe(true);
   });
 
-  it('copy button writes the exact Hevy name and shows Copiado', async () => {
+  it('copy button writes the exact catalog name and shows Copiado', async () => {
     const writeText = vi.fn().mockResolvedValue(undefined);
     Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
     render(<CatalogBrowser items={items} />);

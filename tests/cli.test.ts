@@ -49,7 +49,7 @@ describe('routine-import CLI (S8)', () => {
     const out = join(dir, 'miss.json');
     const r = run('routine-import.mjs', write('miss-src.json', bad), '--out', out);
     expect(r.code).toBe(1);
-    expect(r.err).toContain('days[2].exercises[4].hevy: "Foo" is not in the Hevy catalog');
+    expect(r.err).toContain('days[2].exercises[4].hevy: "Foo" is not in the exercise catalog');
     expect(r.err).toContain('nothing was written');
     expect(existsSync(out)).toBe(false);
   });

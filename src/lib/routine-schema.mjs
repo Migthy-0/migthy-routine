@@ -29,7 +29,7 @@ const at = (path, key) => (path ? `${path}.${key}` : key);
 
 /**
  * @param {unknown} data parsed routine.json
- * @param {Iterable<string>} catalogNames exact Hevy exercise names
+ * @param {Iterable<string>} catalogNames exact catalog exercise names
  * @returns {string[]} errors; empty when valid
  */
 export function validateRoutine(data, catalogNames) {
@@ -143,13 +143,13 @@ export function validateRoutine(data, catalogNames) {
         }
         if (typeof ex.rest !== 'string' || !REST.test(ex.rest)) err(`${ep}.rest`, 'must match M:SS (e.g. "2:15")');
         if (!isStr(ex.hevy)) err(`${ep}.hevy`, 'must be a non-empty string');
-        else if (!catalog.has(ex.hevy)) err(`${ep}.hevy`, `${q(ex.hevy)} is not in the Hevy catalog`);
+        else if (!catalog.has(ex.hevy)) err(`${ep}.hevy`, `${q(ex.hevy)} is not in the exercise catalog`);
         if (!Array.isArray(ex.alternatives) || ex.alternatives.length === 0) err(`${ep}.alternatives`, 'must be a non-empty array');
         else
           ex.alternatives.forEach((alt, k) => {
             const ap = `${ep}.alternatives[${k}]`;
             if (!isStr(alt)) err(ap, 'must be a non-empty string');
-            else if (!catalog.has(alt)) err(ap, `${q(alt)} is not in the Hevy catalog`);
+            else if (!catalog.has(alt)) err(ap, `${q(alt)} is not in the exercise catalog`);
             else if (alt === ex.hevy) err(ap, 'must differ from "hevy"');
           });
         if (ex.altText !== undefined) {

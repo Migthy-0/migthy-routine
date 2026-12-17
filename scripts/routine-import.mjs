@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validate a routine.json (schema v1) against the Hevy catalog and install it as src/data/routine.json.
+// Validate a routine.json (schema v1) against the exercise catalog and install it as src/data/routine.json.
 //
 //   npm run routine:import -- <path-to-routine.json> [--dry-run] [--out <file>]
 //

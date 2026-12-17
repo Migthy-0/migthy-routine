@@ -7,5 +7,5 @@ export const routine = routineData as unknown as Routine;
 
 const imageByName = new Map(catalogData.map((e) => [e.name, e.imageUrl]));
 
-/** Thumbnail of an exercise: always the catalog's image for its Hevy name. */
+/** Thumbnail of an exercise: always the catalog's image for its catalog name. */
 export const exerciseImage = (hevy: string): string => imageByName.get(hevy) ?? '';

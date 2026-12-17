@@ -129,7 +129,7 @@ export default function CatalogBrowser({ items }: Props) {
                   </span>
                 </p>
                 <p className="mt-2 text-[.8rem] text-text-dim">Equipo: {item.equipment}</p>
-                <p className="mt-1 text-[.8rem] text-text-dim">Cómo buscarlo en Hevy: {item.searchTerms}</p>
+                <p className="mt-1 text-[.8rem] text-text-dim">Términos de búsqueda: {item.searchTerms}</p>
                 <CopyButton name={item.name} />
               </article>
             </li>

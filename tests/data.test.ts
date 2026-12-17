@@ -12,7 +12,7 @@ describe('catalog (S4, P6)', () => {
     expect(new Set(catalog.map((e) => e.muscleGroup)).size).toBe(16);
   });
 
-  it('keeps names unique and every image URL an https Hevy thumbnail', () => {
+  it('keeps names unique and every image URL an https catalog thumbnail', () => {
     expect(catalogNames.size).toBe(catalog.length);
     for (const e of catalog) {
       expect(e.imageUrl).toMatch(/^https:\/\/pump-app\.s3\.eu-west-2\.amazonaws\.com\/exercise-thumbnails\//);
@@ -41,7 +41,7 @@ describe('routine (P5, S4, S6)', () => {
     for (const ex of routine.days[5].exercises) expect(Object.keys(ex.loads)).toEqual(['cesar']);
   });
 
-  it('only uses Hevy names and alternatives that exist in the catalog ("No cambies por un ejercicio que no esté en el catálogo de Hevy")', () => {
+  it('only uses catalog names and alternatives that exist in the catalog ("No cambies por un ejercicio que no esté en el catálogo de ejercicios")', () => {
     for (const ex of exercises) {
       expect(catalogNames.has(ex.hevy), ex.hevy).toBe(true);
       for (const alt of ex.alternatives) expect(catalogNames.has(alt), alt).toBe(true);
@@ -51,7 +51,7 @@ describe('routine (P5, S4, S6)', () => {
   it('preserves verbatim anchors from the source page', () => {
     expect(routine.block.pageTitle).toBe('Rutina Recomp · 5 días — Cesar, Mau y Clau');
     expect(routine.why).toHaveLength(6);
-    expect(JSON.stringify(routine.rules)).toContain('No cambies por un ejercicio que no esté en el catálogo de Hevy.');
+    expect(JSON.stringify(routine.rules)).toContain('No cambies por un ejercicio que no esté en el catálogo de ejercicios.');
     expect(routine.why.find((w) => w.term === 'Atletas')?.detail).toBe(
       'Cesar, Mau y Clau. Cada uno tiene su propia carga en cada ejercicio.',
     );

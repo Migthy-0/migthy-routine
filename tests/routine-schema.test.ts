@@ -90,10 +90,10 @@ describe('validateRoutine', () => {
 
   it('reports a catalog miss with its JSON path (S4)', () => {
     expect(check((r) => (r.days[0].exercises[0].hevy = 'Foo'))).toEqual([
-      'days[0].exercises[0].hevy: "Foo" is not in the Hevy catalog',
+      'days[0].exercises[0].hevy: "Foo" is not in the exercise catalog',
     ]);
     expect(check((r) => r.days[1].exercises[0].alternatives.push('Bar'))).toEqual([
-      'days[1].exercises[0].alternatives[1]: "Bar" is not in the Hevy catalog',
+      'days[1].exercises[0].alternatives[1]: "Bar" is not in the exercise catalog',
     ]);
   });
 
