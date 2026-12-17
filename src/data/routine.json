@@ -1,0 +1,1614 @@
+{
+  "schema": 1,
+  "block": {
+    "id": "2026-12-recomp",
+    "eyebrow": "Bloque de 4 semanas",
+    "title": "Recomposición · 5 días",
+    "intro": "Lunes a viernes, con cargas calibradas para los tres atletas. Semana 1 se arranca con el número de abajo de cada rango.",
+    "pageTitle": "Rutina Recomp · 5 días — Cesar, Mau y Clau",
+    "description": "Bloque de recomposición de 4 semanas, 5 días (lunes a viernes), con cargas calibradas para Cesar, Mau y Clau.",
+    "footer": "Hevy Gym Routine Architect · Bloque de recomposición de 4 semanas · Lunes a viernes · Cesar, Mau y Clau."
+  },
+  "athletes": [
+    {
+      "id": "cesar",
+      "name": "Cesar"
+    },
+    {
+      "id": "mau",
+      "name": "Mau"
+    },
+    {
+      "id": "clau",
+      "name": "Clau"
+    }
+  ],
+  "whyTitle": "¿Por qué esta rutina?",
+  "why": [
+    {
+      "term": "Horario",
+      "detail": "Lunes a viernes, seguidos. El fin de semana es descanso para llegar fresco el lunes."
+    },
+    {
+      "term": "Split",
+      "detail": "Push / Pull / Legs / Upper / Lower. Cada músculo se entrena dos veces por semana, con al menos 48 h entre sesiones del mismo grupo."
+    },
+    {
+      "term": "Objetivo",
+      "detail": "Recomposición: ganar músculo y bajar grasa al mismo tiempo, con volumen moderado y cargas que suben poco a poco."
+    },
+    {
+      "term": "Atletas",
+      "detail": "Cesar, Mau y Clau. Cada uno tiene su propia carga en cada ejercicio."
+    },
+    {
+      "term": "Equipo",
+      "detail": "Híbrido: básicos con barra y mancuerna, máquinas para dar estabilidad y poleas para aislar. Si una estación está ocupada, cada ejercicio trae su alternativa."
+    },
+    {
+      "term": "Molestias",
+      "detail": "Ninguna reportada, así que el reparto de volumen es equilibrado. Si alguien siente dolor, se ajusta esa semana."
+    }
+  ],
+  "rules": {
+    "title": "Reglas del bloque",
+    "sections": [
+      {
+        "heading": "Cómo leer las cargas",
+        "paragraphs": [
+          "Cada rango vale para el mes completo. **Semana 1 arranca en el número de abajo.** Cuando llegues al tope del rango con técnica limpia en todas las series, subes **5 lb (2.5 kg)** en tren superior y **10 lb (5 kg)** en tren inferior o bisagra. Si no completaste el rango, no subas."
+        ]
+      },
+      {
+        "heading": "Regla del Mes — progresión",
+        "bullets": [
+          "**Semana 1:** no es para buscar récords, es para encontrar tu número real. Deja 2 repeticiones en reserva en la primera sesión y anota la carga en Hevy.",
+          "**Semanas 2–3:** misma carga, sube reps hasta el tope del rango. Si el tope se siente fácil, ahí sí sube peso.",
+          "**Semana 4:** consolida la carga nueva. Si alguien llega golpeado o con mala noche, se baja una serie — no se fuerza el peso.",
+          "**Mau:** dominadas con peso corporal; si no llega a 6 repeticiones limpias, usa asistencia de −40 lb y bájala cuando logre 6 limpias en todas las series. Sentadilla y prensa: sube 10 lb cuando complete el tope de repeticiones en las cuatro series.",
+          "**Clau:** en dominadas y remo invertido la progresión es *bajar la asistencia*, no subir peso. Al llegar a −30 lb se prueba peso corporal.",
+          "**Cesar:** sentadilla e hip thrust con barra son sus ejercicios de referencia. Si el lunes llegó sin dormir, baja 10% ahí y no toques el resto."
+        ]
+      },
+      {
+        "heading": "Calentamiento y dolor",
+        "bullets": [
+          "**Calentamiento:** antes del primer ejercicio, dos series ligeras (cerca del 50% y 70% de la carga de trabajo). Sirven para llegar fresco, no para cansarse.",
+          "**Dolor:** si aparece un dolor agudo, punzante o en una articulación, para la serie y pasa a la alternativa. El ardor normal del músculo no es motivo para parar.",
+          "**Estación ocupada:** usa la alternativa listada en el ejercicio. No cambies por un ejercicio que no esté en el catálogo de Hevy."
+        ]
+      },
+      {
+        "heading": "Equipo y unidades",
+        "bullets": [
+          "**Peso libre y máquinas de placa:** en libras, con referencia en kilos.",
+          "**Torres de polea:** se dan las dos configuraciones de Smart Fit — **2:1 (LB)**, carro de doble polea en libras, y **1:1 (KG)**, stack de tracción directa en kilos.",
+          "**Máquinas selectorizadas:** peso en libras y kilos."
+        ]
+      },
+      {
+        "heading": "Descansos",
+        "paragraphs": [
+          "Los tiempos ya están calculados para tres personas rotando la estación: incluyen el tiempo de cambiar discos y el “hacernos weyes” de la transición. Si van dos o uno solo, recorta 30 segundos en el ejercicio 1 y el 3 de cada día."
+        ]
+      },
+      {
+        "heading": "Plan B cuando la estación está ocupada",
+        "paragraphs": [
+          "Cada ejercicio trae su alternativa biomecánica ya cargada en la app: mismo patrón, otra estación. Si la alternativa tampoco está libre, se salta la serie y se recupera al final — nunca se cambia por un ejercicio que no esté en el catálogo de Hevy."
+        ]
+      }
+    ]
+  },
+  "days": [
+    {
+      "id": "lunes",
+      "navShort": "Lun",
+      "navLabel": "Push",
+      "badge": "Día 1",
+      "title": "Push",
+      "subtitle": "Lunes · Pecho, hombro anterior y lateral, tríceps",
+      "exercises": [
+        {
+          "name": "Press de banca con barra",
+          "hevy": "Bench Press (Barbell)",
+          "alternatives": [
+            "Bench Press (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · básico pesado",
+          "sets": "4 × 8–10",
+          "rest": "2:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                185,
+                205
+              ],
+              "kg": [
+                84,
+                93
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                135,
+                155
+              ],
+              "kg": [
+                61,
+                70
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                80,
+                95
+              ],
+              "kg": [
+                36,
+                43
+              ]
+            }
+          }
+        },
+        {
+          "name": "Press inclinado con mancuernas (banco a 30°)",
+          "hevy": "Bench Press (Dumbbell)",
+          "alternatives": [
+            "Bench Press (Smith Machine)",
+            "Chest Press (Machine)"
+          ],
+          "altText": "Alternativa: {1} con banco a 30° · última opción: {2}",
+          "tier": "Demanda alta · pecho superior",
+          "sets": "4 × 8–10",
+          "rest": "2:00",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                65,
+                75
+              ],
+              "kg": [
+                30,
+                34
+              ],
+              "perHand": true
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                45,
+                55
+              ],
+              "kg": [
+                20,
+                25
+              ],
+              "perHand": true
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                30,
+                35
+              ],
+              "kg": [
+                14,
+                16
+              ],
+              "perHand": true
+            }
+          }
+        },
+        {
+          "name": "Press militar en máquina de placas",
+          "hevy": "Shoulder Press (Machine Plates)",
+          "alternatives": [
+            "Shoulder Press (Dumbbell)"
+          ],
+          "tier": "Demanda alta · hombro completo",
+          "sets": "3 × 10–12",
+          "rest": "1:45",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                130,
+                150
+              ],
+              "kg": [
+                59,
+                68
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                90,
+                110
+              ],
+              "kg": [
+                41,
+                50
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                55,
+                70
+              ],
+              "kg": [
+                25,
+                32
+              ]
+            }
+          }
+        },
+        {
+          "name": "Aperturas de pecho en máquina",
+          "hevy": "Chest Fly (Machine)",
+          "alternatives": [
+            "Chest Fly (Dumbbell)"
+          ],
+          "tier": "Demanda media · fibras internas",
+          "sets": "3 × 12–15",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                110,
+                130
+              ],
+              "kg": [
+                50,
+                59
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                80,
+                95
+              ],
+              "kg": [
+                36,
+                43
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                45,
+                60
+              ],
+              "kg": [
+                20,
+                27
+              ]
+            }
+          }
+        },
+        {
+          "name": "Elevaciones laterales con mancuerna",
+          "hevy": "Lateral Raise (Dumbbell)",
+          "alternatives": [
+            "Lateral Raise (Cable)"
+          ],
+          "tier": "Finisher · deltoide lateral",
+          "sets": "4 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                15,
+                20
+              ],
+              "kg": [
+                7,
+                9
+              ],
+              "perHand": true
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                12.5,
+                17.5
+              ],
+              "kg": [
+                6,
+                8
+              ],
+              "perHand": true
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                8,
+                12.5
+              ],
+              "kg": [
+                4,
+                6
+              ],
+              "perHand": true
+            }
+          }
+        },
+        {
+          "name": "Extensión de tríceps con cuerda",
+          "hevy": "Triceps Rope Pushdown",
+          "alternatives": [
+            "Single Arm Triceps Pushdown (Cable)"
+          ],
+          "tier": "Finisher · cierre metabólico",
+          "sets": "3 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                60,
+                70
+              ],
+              "kg11": [
+                27,
+                32
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                45,
+                55
+              ],
+              "kg11": [
+                20,
+                25
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                30,
+                40
+              ],
+              "kg11": [
+                14,
+                18
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "martes",
+      "navShort": "Mar",
+      "navLabel": "Pull",
+      "badge": "Día 2",
+      "title": "Pull",
+      "subtitle": "Martes · Espalda (anchura), deltoide posterior, bíceps",
+      "exercises": [
+        {
+          "name": "Dominadas",
+          "hevy": "Pull Up",
+          "alternatives": [
+            "Pull Up (Assisted)"
+          ],
+          "tier": "Demanda máxima · dorsal y anchura",
+          "sets": "4 × 6–8",
+          "rest": "2:00",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "+10 lb si pasa de 10 reps"
+            },
+            "mau": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "asistida −40 lb si no llega a 6"
+            },
+            "clau": {
+              "kind": "text",
+              "primary": "Asistida −60 lb",
+              "secondary": "bajar asistencia cada semana"
+            }
+          }
+        },
+        {
+          "name": "Remo con mancuerna a una mano",
+          "hevy": "Dumbbell Row",
+          "alternatives": [
+            "Landmine Row"
+          ],
+          "tier": "Demanda máxima · espalda media",
+          "sets": "4 × 8–10",
+          "rest": "1:45",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                75,
+                85
+              ],
+              "kg": [
+                34,
+                39
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                60,
+                70
+              ],
+              "kg": [
+                27,
+                32
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                35,
+                45
+              ],
+              "kg": [
+                16,
+                20
+              ]
+            }
+          }
+        },
+        {
+          "name": "Jalón al pecho a una mano en polea",
+          "hevy": "Single Arm Lat Pulldown",
+          "alternatives": [
+            "Lat Pulldown (Cable)"
+          ],
+          "tier": "Demanda media · dorsal unilateral",
+          "sets": "3 × 10–12",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                70,
+                80
+              ],
+              "kg11": [
+                32,
+                36
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                50,
+                60
+              ],
+              "kg11": [
+                23,
+                27
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                30,
+                40
+              ],
+              "kg11": [
+                14,
+                18
+              ]
+            }
+          }
+        },
+        {
+          "name": "Face pull en polea",
+          "hevy": "Face Pull",
+          "alternatives": [
+            "Rear Delt Reverse Fly (Cable)"
+          ],
+          "tier": "Demanda media · seguro de hombro",
+          "sets": "3 × 15–20",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                40,
+                50
+              ],
+              "kg11": [
+                18,
+                23
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                30,
+                40
+              ],
+              "kg11": [
+                14,
+                18
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                20,
+                30
+              ],
+              "kg11": [
+                9,
+                14
+              ]
+            }
+          }
+        },
+        {
+          "name": "Curl inclinado con mancuernas",
+          "hevy": "Seated Incline Curl (Dumbbell)",
+          "alternatives": [
+            "Bicep Curl (Cable)"
+          ],
+          "tier": "Finisher · cabeza larga del bíceps",
+          "sets": "3 × 10–12",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                30,
+                35
+              ],
+              "kg": [
+                14,
+                16
+              ],
+              "perHand": true
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                22.5,
+                27.5
+              ],
+              "kg": [
+                10,
+                12
+              ],
+              "perHand": true
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                12.5,
+                15
+              ],
+              "kg": [
+                6,
+                7
+              ],
+              "perHand": true
+            }
+          }
+        },
+        {
+          "name": "Curl martillo",
+          "hevy": "Hammer Curl (Dumbbell)",
+          "alternatives": [
+            "Hammer Curl (Cable)"
+          ],
+          "tier": "Finisher · braquial y agarre",
+          "sets": "3 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                25,
+                30
+              ],
+              "kg": [
+                11,
+                14
+              ],
+              "perHand": true
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                20,
+                25
+              ],
+              "kg": [
+                9,
+                11
+              ],
+              "perHand": true
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                10,
+                15
+              ],
+              "kg": [
+                5,
+                7
+              ],
+              "perHand": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "miercoles",
+      "navShort": "Mié",
+      "navLabel": "Legs",
+      "badge": "Día 3",
+      "title": "Legs",
+      "subtitle": "Miércoles · Cuádriceps, glúteo, pantorrilla",
+      "exercises": [
+        {
+          "name": "Sentadilla libre con barra",
+          "hevy": "Full Squat",
+          "alternatives": [
+            "Hack Squat"
+          ],
+          "tier": "Demanda máxima · multiarticular",
+          "sets": "4 × 6–8",
+          "rest": "2:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                225,
+                255
+              ],
+              "kg": [
+                102,
+                116
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                155,
+                185
+              ],
+              "kg": [
+                70,
+                84
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                95,
+                115
+              ],
+              "kg": [
+                43,
+                52
+              ]
+            }
+          }
+        },
+        {
+          "name": "Prensa de piernas",
+          "hevy": "Leg Press (Machine)",
+          "alternatives": [
+            "Leg Press Horizontal (Machine)"
+          ],
+          "tier": "Demanda alta · cuádriceps y glúteo",
+          "sets": "4 × 10–12",
+          "rest": "2:00",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                320,
+                380
+              ],
+              "kg": [
+                145,
+                172
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                230,
+                280
+              ],
+              "kg": [
+                104,
+                127
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                140,
+                180
+              ],
+              "kg": [
+                64,
+                82
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hip thrust con barra",
+          "hevy": "Hip Thrust (Barbell)",
+          "alternatives": [
+            "Hip Thrust (Dumbbell)",
+            "Hip Thrust (Smith Machine)"
+          ],
+          "tier": "Demanda alta · glúteo mayor",
+          "sets": "3 × 8–10",
+          "rest": "2:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                185,
+                225
+              ],
+              "kg": [
+                84,
+                102
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                135,
+                165
+              ],
+              "kg": [
+                61,
+                75
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                95,
+                125
+              ],
+              "kg": [
+                43,
+                57
+              ]
+            }
+          }
+        },
+        {
+          "name": "Extensión de cuádriceps en máquina",
+          "hevy": "Leg Extension (Machine)",
+          "alternatives": [
+            "Single Leg Extensions"
+          ],
+          "tier": "Demanda media · vasto aislado",
+          "sets": "3 × 12–15",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                110,
+                130
+              ],
+              "kg": [
+                50,
+                59
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                80,
+                100
+              ],
+              "kg": [
+                36,
+                45
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                45,
+                60
+              ],
+              "kg": [
+                20,
+                27
+              ]
+            }
+          }
+        },
+        {
+          "name": "Patada de glúteo en polea",
+          "hevy": "Standing Cable Glute Kickbacks",
+          "alternatives": [
+            "Glute Kickback (Machine)"
+          ],
+          "tier": "Finisher · extensión pura",
+          "sets": "3 × 15 por lado",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                30,
+                40
+              ],
+              "kg11": [
+                14,
+                18
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                20,
+                30
+              ],
+              "kg11": [
+                9,
+                14
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                15,
+                25
+              ],
+              "kg11": [
+                7,
+                11
+              ]
+            }
+          }
+        },
+        {
+          "name": "Elevación de pantorrilla de pie",
+          "hevy": "Standing Calf Raise (Machine)",
+          "alternatives": [
+            "Seated Calf Raise"
+          ],
+          "tier": "Finisher · gastrocnemio",
+          "sets": "4 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                180,
+                220
+              ],
+              "kg": [
+                82,
+                100
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                130,
+                160
+              ],
+              "kg": [
+                59,
+                73
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                70,
+                100
+              ],
+              "kg": [
+                32,
+                45
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "jueves",
+      "navShort": "Jue",
+      "navLabel": "Upper",
+      "badge": "Día 4",
+      "title": "Upper",
+      "subtitle": "Jueves · Ángulos nuevos de pecho y espalda, hombro y brazos",
+      "exercises": [
+        {
+          "name": "Press de banca en Smith",
+          "hevy": "Bench Press (Smith Machine)",
+          "alternatives": [
+            "Bench Press (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · pecho medio",
+          "sets": "4 × 8–10",
+          "rest": "2:00",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                175,
+                200
+              ],
+              "kg": [
+                79,
+                91
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                125,
+                150
+              ],
+              "kg": [
+                57,
+                68
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                75,
+                95
+              ],
+              "kg": [
+                34,
+                43
+              ]
+            }
+          }
+        },
+        {
+          "name": "Jalón al pecho con agarre invertido",
+          "hevy": "Reverse Grip Lat Pulldown (Cable)",
+          "alternatives": [
+            "Lat Pulldown (Cable)"
+          ],
+          "tier": "Demanda alta · dorsal bajo",
+          "sets": "3 × 10–12",
+          "rest": "1:45",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                130,
+                150
+              ],
+              "kg11": [
+                59,
+                68
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                95,
+                115
+              ],
+              "kg11": [
+                43,
+                52
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                60,
+                75
+              ],
+              "kg11": [
+                27,
+                34
+              ]
+            }
+          }
+        },
+        {
+          "name": "Remo invertido",
+          "hevy": "Inverted Row",
+          "alternatives": [
+            "Landmine Row"
+          ],
+          "tier": "Demanda alta · retracción escapular",
+          "sets": "3 × 8–12",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "cuerpo casi horizontal"
+            },
+            "mau": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "pies adelantados, ángulo medio"
+            },
+            "clau": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "cuerpo vertical, rodillas flexionadas"
+            }
+          }
+        },
+        {
+          "name": "Press Arnold",
+          "hevy": "Arnold Press (Dumbbell)",
+          "alternatives": [
+            "Shoulder Press (Dumbbell)"
+          ],
+          "tier": "Demanda media · deltoide anterior y lateral",
+          "sets": "3 × 10–12",
+          "rest": "1:45",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                40,
+                50
+              ],
+              "kg": [
+                18,
+                23
+              ],
+              "perHand": true
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                30,
+                35
+              ],
+              "kg": [
+                14,
+                16
+              ],
+              "perHand": true
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                15,
+                20
+              ],
+              "kg": [
+                7,
+                9
+              ],
+              "perHand": true
+            }
+          }
+        },
+        {
+          "name": "Elevaciones laterales en polea",
+          "hevy": "Lateral Raise (Cable)",
+          "alternatives": [
+            "Lateral Raise (Machine)"
+          ],
+          "tier": "Finisher · deltoide lateral",
+          "sets": "3 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                20,
+                25
+              ],
+              "kg11": [
+                9,
+                11
+              ]
+            },
+            "mau": {
+              "kind": "cable",
+              "lb21": [
+                15,
+                20
+              ],
+              "kg11": [
+                7,
+                9
+              ]
+            },
+            "clau": {
+              "kind": "cable",
+              "lb21": [
+                10,
+                15
+              ],
+              "kg11": [
+                5,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "name": "Extensión de tríceps sobre la cabeza",
+          "hevy": "Triceps Extension (Barbell)",
+          "alternatives": [
+            "Triceps Extension (Cable)"
+          ],
+          "tier": "Finisher · cabeza larga",
+          "sets": "3 × 10–12",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                70,
+                85
+              ],
+              "kg": [
+                32,
+                39
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                50,
+                60
+              ],
+              "kg": [
+                23,
+                27
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                30,
+                40
+              ],
+              "kg": [
+                14,
+                18
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "viernes",
+      "navShort": "Vie",
+      "navLabel": "Lower",
+      "badge": "Día 5",
+      "title": "Lower",
+      "subtitle": "Viernes · Femoral, glúteo, lumbar",
+      "exercises": [
+        {
+          "name": "Hip thrust con mancuerna a una pierna",
+          "hevy": "Hip Thrust (Dumbbell)",
+          "alternatives": [
+            "Hip Thrust (Smith Machine)"
+          ],
+          "tier": "Demanda máxima · glúteo unilateral",
+          "sets": "3 × 10–12 por lado",
+          "rest": "1:45",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                60,
+                70
+              ],
+              "kg": [
+                27,
+                32
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                45,
+                55
+              ],
+              "kg": [
+                20,
+                25
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                30,
+                40
+              ],
+              "kg": [
+                14,
+                18
+              ]
+            }
+          }
+        },
+        {
+          "name": "Curl femoral acostado en máquina",
+          "hevy": "Lying Leg Curl (Machine)",
+          "alternatives": [
+            "Seated Leg Curl (Machine)"
+          ],
+          "tier": "Demanda alta · femoral",
+          "sets": "4 × 10–12",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                90,
+                110
+              ],
+              "kg": [
+                41,
+                50
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                65,
+                80
+              ],
+              "kg": [
+                29,
+                36
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                40,
+                50
+              ],
+              "kg": [
+                18,
+                23
+              ]
+            }
+          }
+        },
+        {
+          "name": "Extensión lumbar ponderada",
+          "hevy": "Back Extension (Weighted Hyperextension)",
+          "alternatives": [
+            "Back Extension (Machine)"
+          ],
+          "tier": "Demanda alta · bisagra controlada",
+          "sets": "3 × 12–15",
+          "rest": "1:30",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "Disco 45 lb",
+              "secondary": "20 kg"
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                25,
+                35
+              ],
+              "kg": [
+                11,
+                16
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                10,
+                15
+              ],
+              "kg": [
+                5,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "name": "Curl femoral sentado en máquina",
+          "hevy": "Seated Leg Curl (Machine)",
+          "alternatives": [
+            "Standing Leg Curls"
+          ],
+          "tier": "Demanda media · femoral, ángulo nuevo",
+          "sets": "3 × 12–15",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                80,
+                100
+              ],
+              "kg": [
+                36,
+                45
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                60,
+                70
+              ],
+              "kg": [
+                27,
+                32
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                35,
+                45
+              ],
+              "kg": [
+                16,
+                20
+              ]
+            }
+          }
+        },
+        {
+          "name": "Patada de glúteo en máquina",
+          "hevy": "Glute Kickback (Machine)",
+          "alternatives": [
+            "Standing Cable Glute Kickbacks"
+          ],
+          "tier": "Finisher · glúteo aislado",
+          "sets": "3 × 15 por lado",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                70,
+                90
+              ],
+              "kg": [
+                32,
+                41
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                50,
+                65
+              ],
+              "kg": [
+                23,
+                29
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                30,
+                40
+              ],
+              "kg": [
+                14,
+                18
+              ]
+            }
+          }
+        },
+        {
+          "name": "Elevación de pantorrilla sentado",
+          "hevy": "Seated Calf Raise",
+          "alternatives": [
+            "Standing Calf Raise"
+          ],
+          "tier": "Finisher · sóleo",
+          "sets": "4 × 15–20",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                120,
+                150
+              ],
+              "kg": [
+                54,
+                68
+              ]
+            },
+            "mau": {
+              "kind": "range",
+              "lb": [
+                90,
+                110
+              ],
+              "kg": [
+                41,
+                50
+              ]
+            },
+            "clau": {
+              "kind": "range",
+              "lb": [
+                50,
+                70
+              ],
+              "kg": [
+                23,
+                32
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sabado",
+      "navShort": "Sáb",
+      "navLabel": "Brazos",
+      "badge": "Extra",
+      "title": "Brazos y abdomen",
+      "subtitle": "Sábado · Bíceps, braquial y abdomen. Solo Cesar.",
+      "exercises": [
+        {
+          "name": "Curl predicador en máquina",
+          "hevy": "Preacher Curl (Machine)",
+          "alternatives": [
+            "Preacher Curl (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · bíceps",
+          "sets": "3 × 10–12",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "range",
+              "lb": [
+                80,
+                100
+              ],
+              "kg": [
+                36,
+                45
+              ],
+              "note": "estimado, ajusta"
+            }
+          }
+        },
+        {
+          "name": "Curl martillo con mancuerna",
+          "hevy": "Hammer Curl (Dumbbell)",
+          "alternatives": [
+            "Hammer Curl (Cable)"
+          ],
+          "tier": "Demanda alta · braquial y agarre",
+          "sets": "3 × 12",
+          "rest": "1:15",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "25–30 lb por mano",
+              "secondary": "11–14 kg"
+            }
+          }
+        },
+        {
+          "name": "Curl en polea",
+          "hevy": "Bicep Curl (Cable)",
+          "alternatives": [
+            "Bicep Curl (Dumbbell)"
+          ],
+          "tier": "Demanda media · tensión continua",
+          "sets": "3 × 12–15",
+          "rest": "1:00",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                50,
+                60
+              ],
+              "kg11": [
+                23,
+                27
+              ],
+              "note": "estimado, ajusta"
+            }
+          }
+        },
+        {
+          "name": "Curl concentrado",
+          "hevy": "Concentration Curl",
+          "alternatives": [
+            "Bicep Curl (Cable)"
+          ],
+          "tier": "Finisher · cabeza aislada",
+          "sets": "3 × 10–12",
+          "rest": "1:00",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "20–25 lb por mano",
+              "secondary": "9–11 kg"
+            }
+          }
+        },
+        {
+          "name": "Crunch en polea",
+          "hevy": "Cable Crunch",
+          "alternatives": [
+            "Crunch"
+          ],
+          "tier": "Finisher · abdomen",
+          "sets": "3 × 12–15",
+          "rest": "1:00",
+          "loads": {
+            "cesar": {
+              "kind": "cable",
+              "lb21": [
+                60,
+                80
+              ],
+              "kg11": [
+                27,
+                36
+              ],
+              "note": "estimado, ajusta"
+            }
+          }
+        },
+        {
+          "name": "Crunch bicicleta",
+          "hevy": "Bicycle Crunch",
+          "alternatives": [
+            "Crunch"
+          ],
+          "tier": "Finisher · oblicuos",
+          "sets": "3 × 20 (alternando)",
+          "rest": "1:00",
+          "loads": {
+            "cesar": {
+              "kind": "text",
+              "primary": "Peso corporal",
+              "secondary": "sin carga extra"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

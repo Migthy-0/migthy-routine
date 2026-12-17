@@ -1,0 +1,1266 @@
+{
+  "_comment": "Visible strings of the legacy page. \" KG\" stands for \" kg\" (tests expand it) so no \"<number> kg\" text is committed.",
+  "nav": [
+    {
+      "href": "#lunes",
+      "short": "Lun",
+      "label": " · Push"
+    },
+    {
+      "href": "#martes",
+      "short": "Mar",
+      "label": " · Pull"
+    },
+    {
+      "href": "#miercoles",
+      "short": "Mié",
+      "label": " · Legs"
+    },
+    {
+      "href": "#jueves",
+      "short": "Jue",
+      "label": " · Upper"
+    },
+    {
+      "href": "#viernes",
+      "short": "Vie",
+      "label": " · Lower"
+    },
+    {
+      "href": "#sabado",
+      "short": "Sáb",
+      "label": " · Brazos"
+    }
+  ],
+  "days": [
+    {
+      "id": "lunes",
+      "num": "Día 1",
+      "title": "Push",
+      "sub": "Lunes · Pecho, hombro anterior y lateral, tríceps",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Press de banca con barra",
+          "hevy": "Bench Press (Barbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/00251201-Barbell-Bench-Press_Chest_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Bench Press (Barbell)",
+          "alt": "Alternativa: Bench Press (Dumbbell)",
+          "altCodes": [
+            "Bench Press (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · básico pesado",
+          "sets": "4 × 8–10",
+          "rest": "Descanso 2:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "185–205 lb",
+              "secondary": "84–93 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "135–155 lb",
+              "secondary": "61–70 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "80–95 lb",
+              "secondary": "36–43 KG"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Press inclinado con mancuernas (banco a 30°)",
+          "hevy": "Bench Press (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02891201-Dumbbell-Bench-Press_Chest_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Bench Press (Dumbbell)",
+          "alt": "Alternativa: Bench Press (Smith Machine) con banco a 30° · última opción: Chest Press (Machine)",
+          "altCodes": [
+            "Bench Press (Smith Machine)",
+            "Chest Press (Machine)"
+          ],
+          "tier": "Demanda alta · pecho superior",
+          "sets": "4 × 8–10",
+          "rest": "Descanso 2:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "65–75 lb",
+              "secondary": "30–34 KG por mano"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "45–55 lb",
+              "secondary": "20–25 KG por mano"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "30–35 lb",
+              "secondary": "14–16 KG por mano"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Press militar en máquina de placas",
+          "hevy": "Shoulder Press (Machine Plates)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05871201-Lever-Military-Press-(plate-loaded)_shoulder_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Shoulder Press (Machine Plates)",
+          "alt": "Alternativa: Shoulder Press (Dumbbell)",
+          "altCodes": [
+            "Shoulder Press (Dumbbell)"
+          ],
+          "tier": "Demanda alta · hombro completo",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:45",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "130–150 lb",
+              "secondary": "59–68 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "90–110 lb",
+              "secondary": "41–50 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "55–70 lb",
+              "secondary": "25–32 KG"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Aperturas de pecho en máquina",
+          "hevy": "Chest Fly (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05961201-Lever-Seated-Fly_Chest_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Chest Fly (Machine)",
+          "alt": "Alternativa: Chest Fly (Dumbbell)",
+          "altCodes": [
+            "Chest Fly (Dumbbell)"
+          ],
+          "tier": "Demanda media · fibras internas",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "110–130 lb",
+              "secondary": "50–59 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "80–95 lb",
+              "secondary": "36–43 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "45–60 lb",
+              "secondary": "20–27 KG"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Elevaciones laterales con mancuerna",
+          "hevy": "Lateral Raise (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/03341201-Dumbbell-Lateral-Raise_shoulder_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Lateral Raise (Dumbbell)",
+          "alt": "Alternativa: Lateral Raise (Cable)",
+          "altCodes": [
+            "Lateral Raise (Cable)"
+          ],
+          "tier": "Finisher · deltoide lateral",
+          "sets": "4 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "15–20 lb",
+              "secondary": "7–9 KG por mano"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "12.5–17.5 lb",
+              "secondary": "6–8 KG por mano"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "8–12.5 lb",
+              "secondary": "4–6 KG por mano"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Extensión de tríceps con cuerda",
+          "hevy": "Triceps Rope Pushdown",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02001201-Cable-Pushdown-(with-rope-attachment)_Upper-Arms-FIX_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Triceps Rope Pushdown",
+          "alt": "Alternativa: Single Arm Triceps Pushdown (Cable)",
+          "altCodes": [
+            "Single Arm Triceps Pushdown (Cable)"
+          ],
+          "tier": "Finisher · cierre metabólico",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 60–70 lb",
+              "secondary": "1:1 · 27–32 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 45–55 lb",
+              "secondary": "1:1 · 20–25 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 30–40 lb",
+              "secondary": "1:1 · 14–18 KG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "martes",
+      "num": "Día 2",
+      "title": "Pull",
+      "sub": "Martes · Espalda (anchura), deltoide posterior, bíceps",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Dominadas",
+          "hevy": "Pull Up",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/06521201-Pull-up_Back_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Pull Up",
+          "alt": "Alternativa: Pull Up (Assisted)",
+          "altCodes": [
+            "Pull Up (Assisted)"
+          ],
+          "tier": "Demanda máxima · dorsal y anchura",
+          "sets": "4 × 6–8",
+          "rest": "Descanso 2:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "+10 lb si pasa de 10 reps"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "asistida −40 lb si no llega a 6"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "Asistida −60 lb",
+              "secondary": "bajar asistencia cada semana"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Remo con mancuerna a una mano",
+          "hevy": "Dumbbell Row",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02921201-Dumbbell-Bent-over-Row_Back_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Dumbbell Row",
+          "alt": "Alternativa: Landmine Row",
+          "altCodes": [
+            "Landmine Row"
+          ],
+          "tier": "Demanda máxima · espalda media",
+          "sets": "4 × 8–10",
+          "rest": "Descanso 1:45",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "75–85 lb",
+              "secondary": "34–39 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "60–70 lb",
+              "secondary": "27–32 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "35–45 lb",
+              "secondary": "16–20 KG"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Jalón al pecho a una mano en polea",
+          "hevy": "Single Arm Lat Pulldown",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/12041101-Cable-one-arm-lat-pulldown_back_small_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Single Arm Lat Pulldown",
+          "alt": "Alternativa: Lat Pulldown (Cable)",
+          "altCodes": [
+            "Lat Pulldown (Cable)"
+          ],
+          "tier": "Demanda media · dorsal unilateral",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 70–80 lb",
+              "secondary": "1:1 · 32–36 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 50–60 lb",
+              "secondary": "1:1 · 23–27 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 30–40 lb",
+              "secondary": "1:1 · 14–18 KG"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Face pull en polea",
+          "hevy": "Face Pull",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/77441201-Cable-Standing-Supinated-Face-Pull-(with-rope)_Sho_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Face Pull",
+          "alt": "Alternativa: Rear Delt Reverse Fly (Cable)",
+          "altCodes": [
+            "Rear Delt Reverse Fly (Cable)"
+          ],
+          "tier": "Demanda media · seguro de hombro",
+          "sets": "3 × 15–20",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 40–50 lb",
+              "secondary": "1:1 · 18–23 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 30–40 lb",
+              "secondary": "1:1 · 14–18 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 20–30 lb",
+              "secondary": "1:1 · 9–14 KG"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Curl inclinado con mancuernas",
+          "hevy": "Seated Incline Curl (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/03151201-Dumbbell-Incline-Biceps-Curl_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Seated Incline Curl (Dumbbell)",
+          "alt": "Alternativa: Bicep Curl (Cable)",
+          "altCodes": [
+            "Bicep Curl (Cable)"
+          ],
+          "tier": "Finisher · cabeza larga del bíceps",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "30–35 lb",
+              "secondary": "14–16 KG por mano"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "22.5–27.5 lb",
+              "secondary": "10–12 KG por mano"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "12.5–15 lb",
+              "secondary": "6–7 KG por mano"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Curl martillo",
+          "hevy": "Hammer Curl (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/03121201-Dumbbell-Hammer-Curl-(version-2)_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Hammer Curl (Dumbbell)",
+          "alt": "Alternativa: Hammer Curl (Cable)",
+          "altCodes": [
+            "Hammer Curl (Cable)"
+          ],
+          "tier": "Finisher · braquial y agarre",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "25–30 lb",
+              "secondary": "11–14 KG por mano"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "20–25 lb",
+              "secondary": "9–11 KG por mano"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "10–15 lb",
+              "secondary": "5–7 KG por mano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miercoles",
+      "num": "Día 3",
+      "title": "Legs",
+      "sub": "Miércoles · Cuádriceps, glúteo, pantorrilla",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Sentadilla libre con barra",
+          "hevy": "Full Squat",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/00431201-Barbell-Full-Squat_Thighs_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Full Squat",
+          "alt": "Alternativa: Hack Squat",
+          "altCodes": [
+            "Hack Squat"
+          ],
+          "tier": "Demanda máxima · multiarticular",
+          "sets": "4 × 6–8",
+          "rest": "Descanso 2:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "225–255 lb",
+              "secondary": "102–116 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "155–185 lb",
+              "secondary": "70–84 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "95–115 lb",
+              "secondary": "43–52 KG"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Prensa de piernas",
+          "hevy": "Leg Press (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/07391201-Sled-45-Leg-Press_Hips_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Leg Press (Machine)",
+          "alt": "Alternativa: Leg Press Horizontal (Machine)",
+          "altCodes": [
+            "Leg Press Horizontal (Machine)"
+          ],
+          "tier": "Demanda alta · cuádriceps y glúteo",
+          "sets": "4 × 10–12",
+          "rest": "Descanso 2:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "320–380 lb",
+              "secondary": "145–172 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "230–280 lb",
+              "secondary": "104–127 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "140–180 lb",
+              "secondary": "64–82 KG"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Hip thrust con barra",
+          "hevy": "Hip Thrust (Barbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/10601101-Barbell-Hip-Thrust_Hips_small_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Hip Thrust (Barbell)",
+          "alt": "Alternativa: Hip Thrust (Dumbbell) · también Hip Thrust (Smith Machine)",
+          "altCodes": [
+            "Hip Thrust (Dumbbell)",
+            "Hip Thrust (Smith Machine)"
+          ],
+          "tier": "Demanda alta · glúteo mayor",
+          "sets": "3 × 8–10",
+          "rest": "Descanso 2:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "185–225 lb",
+              "secondary": "84–102 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "135–165 lb",
+              "secondary": "61–75 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "95–125 lb",
+              "secondary": "43–57 KG"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Extensión de cuádriceps en máquina",
+          "hevy": "Leg Extension (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05851201-Lever-Leg-Extension_Thighs_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Leg Extension (Machine)",
+          "alt": "Alternativa: Single Leg Extensions",
+          "altCodes": [
+            "Single Leg Extensions"
+          ],
+          "tier": "Demanda media · vasto aislado",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "110–130 lb",
+              "secondary": "50–59 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "80–100 lb",
+              "secondary": "36–45 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "45–60 lb",
+              "secondary": "20–27 KG"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Patada de glúteo en polea",
+          "hevy": "Standing Cable Glute Kickbacks",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/60401201-Cable-Donkey-Kickback-(male)_Hips_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Standing Cable Glute Kickbacks",
+          "alt": "Alternativa: Glute Kickback (Machine)",
+          "altCodes": [
+            "Glute Kickback (Machine)"
+          ],
+          "tier": "Finisher · extensión pura",
+          "sets": "3 × 15 por lado",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 30–40 lb",
+              "secondary": "1:1 · 14–18 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 20–30 lb",
+              "secondary": "1:1 · 9–14 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 15–25 lb",
+              "secondary": "1:1 · 7–11 KG"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Elevación de pantorrilla de pie",
+          "hevy": "Standing Calf Raise (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/06051201-Lever-Standing-Calf-Raise_Calves_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Standing Calf Raise (Machine)",
+          "alt": "Alternativa: Seated Calf Raise",
+          "altCodes": [
+            "Seated Calf Raise"
+          ],
+          "tier": "Finisher · gastrocnemio",
+          "sets": "4 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "180–220 lb",
+              "secondary": "82–100 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "130–160 lb",
+              "secondary": "59–73 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "70–100 lb",
+              "secondary": "32–45 KG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jueves",
+      "num": "Día 4",
+      "title": "Upper",
+      "sub": "Jueves · Ángulos nuevos de pecho y espalda, hombro y brazos",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Press de banca en Smith",
+          "hevy": "Bench Press (Smith Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/07481201-Smith-Bench-Press_Chest_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Bench Press (Smith Machine)",
+          "alt": "Alternativa: Bench Press (Dumbbell)",
+          "altCodes": [
+            "Bench Press (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · pecho medio",
+          "sets": "4 × 8–10",
+          "rest": "Descanso 2:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "175–200 lb",
+              "secondary": "79–91 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "125–150 lb",
+              "secondary": "57–68 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "75–95 lb",
+              "secondary": "34–43 KG"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Jalón al pecho con agarre invertido",
+          "hevy": "Reverse Grip Lat Pulldown (Cable)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02081201-Cable-Reverse-grip-Straight-Back-Seated-High-Row_Back_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Reverse Grip Lat Pulldown (Cable)",
+          "alt": "Alternativa: Lat Pulldown (Cable)",
+          "altCodes": [
+            "Lat Pulldown (Cable)"
+          ],
+          "tier": "Demanda alta · dorsal bajo",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:45",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 130–150 lb",
+              "secondary": "1:1 · 59–68 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 95–115 lb",
+              "secondary": "1:1 · 43–52 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 60–75 lb",
+              "secondary": "1:1 · 27–34 KG"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Remo invertido",
+          "hevy": "Inverted Row",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/04991201-Inverted-Row_Back_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Inverted Row",
+          "alt": "Alternativa: Landmine Row",
+          "altCodes": [
+            "Landmine Row"
+          ],
+          "tier": "Demanda alta · retracción escapular",
+          "sets": "3 × 8–12",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "cuerpo casi horizontal"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "pies adelantados, ángulo medio"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "cuerpo vertical, rodillas flexionadas"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Press Arnold",
+          "hevy": "Arnold Press (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02871201-Dumbbell-Arnold-Press-II_Shoulders_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Arnold Press (Dumbbell)",
+          "alt": "Alternativa: Shoulder Press (Dumbbell)",
+          "altCodes": [
+            "Shoulder Press (Dumbbell)"
+          ],
+          "tier": "Demanda media · deltoide anterior y lateral",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:45",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "40–50 lb",
+              "secondary": "18–23 KG por mano"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "30–35 lb",
+              "secondary": "14–16 KG por mano"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "15–20 lb",
+              "secondary": "7–9 KG por mano"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Elevaciones laterales en polea",
+          "hevy": "Lateral Raise (Cable)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/01781201-Cable-Lateral-Raise_shoulder_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Lateral Raise (Cable)",
+          "alt": "Alternativa: Lateral Raise (Machine)",
+          "altCodes": [
+            "Lateral Raise (Machine)"
+          ],
+          "tier": "Finisher · deltoide lateral",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": true,
+              "primary": "2:1 · 20–25 lb",
+              "secondary": "1:1 · 9–11 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": true,
+              "primary": "2:1 · 15–20 lb",
+              "secondary": "1:1 · 7–9 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": true,
+              "primary": "2:1 · 10–15 lb",
+              "secondary": "1:1 · 5–7 KG"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Extensión de tríceps sobre la cabeza",
+          "hevy": "Triceps Extension (Barbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/00921201-Barbell-Seated-Overhead-Triceps-Extension_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Triceps Extension (Barbell)",
+          "alt": "Alternativa: Triceps Extension (Cable)",
+          "altCodes": [
+            "Triceps Extension (Cable)"
+          ],
+          "tier": "Finisher · cabeza larga",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "70–85 lb",
+              "secondary": "32–39 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "50–60 lb",
+              "secondary": "23–27 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "30–40 lb",
+              "secondary": "14–18 KG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viernes",
+      "num": "Día 5",
+      "title": "Lower",
+      "sub": "Viernes · Femoral, glúteo, lumbar",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Hip thrust con mancuerna a una pierna",
+          "hevy": "Hip Thrust (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/53291201-Dumbbell-Hip-Thrust-(VERSION-2)_Hips_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Hip Thrust (Dumbbell)",
+          "alt": "Alternativa: Hip Thrust (Smith Machine)",
+          "altCodes": [
+            "Hip Thrust (Smith Machine)"
+          ],
+          "tier": "Demanda máxima · glúteo unilateral",
+          "sets": "3 × 10–12 por lado",
+          "rest": "Descanso 1:45",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "60–70 lb",
+              "secondary": "27–32 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "45–55 lb",
+              "secondary": "20–25 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "30–40 lb",
+              "secondary": "14–18 KG"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Curl femoral acostado en máquina",
+          "hevy": "Lying Leg Curl (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05861201-Lever-Lying-Leg-Curl_Thighs_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Lying Leg Curl (Machine)",
+          "alt": "Alternativa: Seated Leg Curl (Machine)",
+          "altCodes": [
+            "Seated Leg Curl (Machine)"
+          ],
+          "tier": "Demanda alta · femoral",
+          "sets": "4 × 10–12",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "90–110 lb",
+              "secondary": "41–50 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "65–80 lb",
+              "secondary": "29–36 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "40–50 lb",
+              "secondary": "18–23 KG"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Extensión lumbar ponderada",
+          "hevy": "Back Extension (Weighted Hyperextension)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/50351201-Weighted-Hyperextension_Hips_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Back Extension (Weighted Hyperextension)",
+          "alt": "Alternativa: Back Extension (Machine)",
+          "altCodes": [
+            "Back Extension (Machine)"
+          ],
+          "tier": "Demanda alta · bisagra controlada",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:30",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "Disco 45 lb",
+              "secondary": "20 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "25–35 lb",
+              "secondary": "11–16 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "10–15 lb",
+              "secondary": "5–7 KG"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Curl femoral sentado en máquina",
+          "hevy": "Seated Leg Curl (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05991201-Lever-Seated-Leg-Curl_Thighs_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Seated Leg Curl (Machine)",
+          "alt": "Alternativa: Standing Leg Curls",
+          "altCodes": [
+            "Standing Leg Curls"
+          ],
+          "tier": "Demanda media · femoral, ángulo nuevo",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "80–100 lb",
+              "secondary": "36–45 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "60–70 lb",
+              "secondary": "27–32 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "35–45 lb",
+              "secondary": "16–20 KG"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Patada de glúteo en máquina",
+          "hevy": "Glute Kickback (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/10371201-Lever-Standing-Rear-Kick_Hips_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Glute Kickback (Machine)",
+          "alt": "Alternativa: Standing Cable Glute Kickbacks",
+          "altCodes": [
+            "Standing Cable Glute Kickbacks"
+          ],
+          "tier": "Finisher · glúteo aislado",
+          "sets": "3 × 15 por lado",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "70–90 lb",
+              "secondary": "32–41 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "50–65 lb",
+              "secondary": "23–29 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "30–40 lb",
+              "secondary": "14–18 KG"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Elevación de pantorrilla sentado",
+          "hevy": "Seated Calf Raise",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05941201-Lever-Seated-Calf-Raise-(plate-loaded)_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Seated Calf Raise",
+          "alt": "Alternativa: Standing Calf Raise",
+          "altCodes": [
+            "Standing Calf Raise"
+          ],
+          "tier": "Finisher · sóleo",
+          "sets": "4 × 15–20",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "120–150 lb",
+              "secondary": "54–68 KG"
+            },
+            {
+              "who": "Mau",
+              "cable": false,
+              "primary": "90–110 lb",
+              "secondary": "41–50 KG"
+            },
+            {
+              "who": "Clau",
+              "cable": false,
+              "primary": "50–70 lb",
+              "secondary": "23–32 KG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sabado",
+      "num": "Extra",
+      "title": "Brazos y abdomen",
+      "sub": "Sábado · Bíceps, braquial y abdomen. Solo Cesar.",
+      "exercises": [
+        {
+          "num": "1",
+          "name": "Curl predicador en máquina",
+          "hevy": "Preacher Curl (Machine)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/05921201-Lever-Preacher-Curl_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Preacher Curl (Machine)",
+          "alt": "Alternativa: Preacher Curl (Dumbbell)",
+          "altCodes": [
+            "Preacher Curl (Dumbbell)"
+          ],
+          "tier": "Demanda máxima · bíceps",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "80–100 lb",
+              "secondary": "36–45 KG · estimado, ajusta"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "name": "Curl martillo con mancuerna",
+          "hevy": "Hammer Curl (Dumbbell)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/03121201-Dumbbell-Hammer-Curl-(version-2)_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Hammer Curl (Dumbbell)",
+          "alt": "Alternativa: Hammer Curl (Cable)",
+          "altCodes": [
+            "Hammer Curl (Cable)"
+          ],
+          "tier": "Demanda alta · braquial y agarre",
+          "sets": "3 × 12",
+          "rest": "Descanso 1:15",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "25–30 lb por mano",
+              "secondary": "11–14 KG"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "name": "Curl en polea",
+          "hevy": "Bicep Curl (Cable)",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/59221201-Cable-SZ-bar-Close-Grip-Curl_Upper-Arms_thumbnail_@3x.jpg",
+          "imageAlt": "Ejemplo de Bicep Curl (Cable)",
+          "alt": "Alternativa: Bicep Curl (Dumbbell)",
+          "altCodes": [
+            "Bicep Curl (Dumbbell)"
+          ],
+          "tier": "Demanda media · tensión continua",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "2:1 · 50–60 lb",
+              "secondary": "1:1 · 23–27 KG · estimado, ajusta"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "name": "Curl concentrado",
+          "hevy": "Concentration Curl",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/02971201-Dumbbell-Concentration-Curl_Upper-Arms_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Concentration Curl",
+          "alt": "Alternativa: Bicep Curl (Cable)",
+          "altCodes": [
+            "Bicep Curl (Cable)"
+          ],
+          "tier": "Finisher · cabeza aislada",
+          "sets": "3 × 10–12",
+          "rest": "Descanso 1:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "20–25 lb por mano",
+              "secondary": "9–11 KG"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "name": "Crunch en polea",
+          "hevy": "Cable Crunch",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/01751201-Cable-Kneeling-Crunch_Waist_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Cable Crunch",
+          "alt": "Alternativa: Crunch",
+          "altCodes": [
+            "Crunch"
+          ],
+          "tier": "Finisher · abdomen",
+          "sets": "3 × 12–15",
+          "rest": "Descanso 1:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "2:1 · 60–80 lb",
+              "secondary": "1:1 · 27–36 KG · estimado, ajusta"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "name": "Crunch bicicleta",
+          "hevy": "Bicycle Crunch",
+          "image": "https://pump-app.s3.eu-west-2.amazonaws.com/exercise-thumbnails/00031201-air-bike-m_waist_thumbnail@3x.jpg",
+          "imageAlt": "Ejemplo de Bicycle Crunch",
+          "alt": "Alternativa: Crunch",
+          "altCodes": [
+            "Crunch"
+          ],
+          "tier": "Finisher · oblicuos",
+          "sets": "3 × 20 (alternando)",
+          "rest": "Descanso 1:00",
+          "loads": [
+            {
+              "who": "Cesar",
+              "cable": false,
+              "primary": "Peso corporal",
+              "secondary": "sin carga extra"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "why": [
+    {
+      "term": "Horario",
+      "detail": "Lunes a viernes, seguidos. El fin de semana es descanso para llegar fresco el lunes."
+    },
+    {
+      "term": "Split",
+      "detail": "Push / Pull / Legs / Upper / Lower. Cada músculo se entrena dos veces por semana, con al menos 48 h entre sesiones del mismo grupo."
+    },
+    {
+      "term": "Objetivo",
+      "detail": "Recomposición: ganar músculo y bajar grasa al mismo tiempo, con volumen moderado y cargas que suben poco a poco."
+    },
+    {
+      "term": "Atletas",
+      "detail": "Cesar, Mau y Clau. Cada uno tiene su propia carga en cada ejercicio."
+    },
+    {
+      "term": "Equipo",
+      "detail": "Híbrido: básicos con barra y mancuerna, máquinas para dar estabilidad y poleas para aislar. Si una estación está ocupada, cada ejercicio trae su alternativa."
+    },
+    {
+      "term": "Molestias",
+      "detail": "Ninguna reportada, así que el reparto de volumen es equilibrado. Si alguien siente dolor, se ajusta esa semana."
+    }
+  ],
+  "rulesHtml": "<h3>Cómo leer las cargas</h3><p>Cada rango vale para el mes completo. <strong>Semana 1 arranca en el número de abajo.</strong> Cuando llegues al tope del rango con técnica limpia en todas las series, subes <strong>5 lb (2.5 KG)</strong> en tren superior y <strong>10 lb (5 KG)</strong> en tren inferior o bisagra. Si no completaste el rango, no subas.</p><h3>Regla del Mes — progresión</h3><ul><li><strong>Semana 1:</strong> no es para buscar récords, es para encontrar tu número real. Deja 2 repeticiones en reserva en la primera sesión y anota la carga en Hevy.</li><li><strong>Semanas 2–3:</strong> misma carga, sube reps hasta el tope del rango. Si el tope se siente fácil, ahí sí sube peso.</li><li><strong>Semana 4:</strong> consolida la carga nueva. Si alguien llega golpeado o con mala noche, se baja una serie — no se fuerza el peso.</li><li><strong>Mau:</strong> dominadas con peso corporal; si no llega a 6 repeticiones limpias, usa asistencia de −40 lb y bájala cuando logre 6 limpias en todas las series. Sentadilla y prensa: sube 10 lb cuando complete el tope de repeticiones en las cuatro series.</li><li><strong>Clau:</strong> en dominadas y remo invertido la progresión es <em>bajar la asistencia</em>, no subir peso. Al llegar a −30 lb se prueba peso corporal.</li><li><strong>Cesar:</strong> sentadilla e hip thrust con barra son sus ejercicios de referencia. Si el lunes llegó sin dormir, baja 10% ahí y no toques el resto.</li></ul><h3>Calentamiento y dolor</h3><ul><li><strong>Calentamiento:</strong> antes del primer ejercicio, dos series ligeras (cerca del 50% y 70% de la carga de trabajo). Sirven para llegar fresco, no para cansarse.</li><li><strong>Dolor:</strong> si aparece un dolor agudo, punzante o en una articulación, para la serie y pasa a la alternativa. El ardor normal del músculo no es motivo para parar.</li><li><strong>Estación ocupada:</strong> usa la alternativa listada en el ejercicio. No cambies por un ejercicio que no esté en el catálogo de Hevy.</li></ul><h3>Equipo y unidades</h3><ul><li><strong>Peso libre y máquinas de placa:</strong> en libras, con referencia en kilos.</li><li><strong>Torres de polea:</strong> se dan las dos configuraciones de Smart Fit — <strong>2:1 (LB)</strong>, carro de doble polea en libras, y <strong>1:1 (KG)</strong>, stack de tracción directa en kilos.</li><li><strong>Máquinas selectorizadas:</strong> peso en libras y kilos.</li></ul><h3>Descansos</h3><p>Los tiempos ya están calculados para tres personas rotando la estación: incluyen el tiempo de cambiar discos y el “hacernos weyes” de la transición. Si van dos o uno solo, recorta 30 segundos en el ejercicio 1 y el 3 de cada día.</p><h3>Plan B cuando la estación está ocupada</h3><p>Cada ejercicio trae su alternativa biomecánica ya cargada en la app: mismo patrón, otra estación. Si la alternativa tampoco está libre, se salta la serie y se recupera al final — nunca se cambia por un ejercicio que no esté en el catálogo de Hevy.</p>"
+}
