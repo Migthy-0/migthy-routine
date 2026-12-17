@@ -9,8 +9,8 @@ const publicDir = join(__dirname, '..', 'public');
 describe('web manifest', () => {
   it('has the required identity and display fields', () => {
     expect(manifest).toMatchObject({
-      name: 'Gym Routine — Rutina de entrenamiento',
-      short_name: 'Gym Routine',
+      name: 'Migthy Routine',
+      short_name: 'Rutina',
       lang: 'es',
       start_url: '/',
       scope: '/',

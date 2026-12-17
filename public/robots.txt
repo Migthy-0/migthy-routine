@@ -1,2 +1,3 @@
+# Crawling is allowed so link-preview bots can read og tags; the noindex meta keeps search engines out.
 User-agent: *
-Disallow: /
+Allow: /

@@ -2,8 +2,8 @@
 export const THEME_COLOR = '#0e1116';
 
 export const manifest = {
-  name: 'Gym Routine — Rutina de entrenamiento',
-  short_name: 'Gym Routine',
+  name: 'Migthy Routine',
+  short_name: 'Rutina',
   lang: 'es',
   start_url: '/',
   scope: '/',

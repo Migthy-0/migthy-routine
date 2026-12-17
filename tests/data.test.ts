@@ -49,7 +49,7 @@ describe('routine (P5, S4, S6)', () => {
   });
 
   it('preserves verbatim anchors from the source page', () => {
-    expect(routine.block.pageTitle).toBe('Rutina Recomp · 5 días — Cesar, Mau y Clau');
+    expect(routine.block.pageTitle).toBe('Rutina de Recomposición · 5 días | Migthy Routine');
     expect(routine.why).toHaveLength(6);
     expect(JSON.stringify(routine.rules)).toContain('No cambies por un ejercicio que no esté en el catálogo de ejercicios.');
     expect(routine.why.find((w) => w.term === 'Atletas')?.detail).toBe(

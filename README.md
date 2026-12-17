@@ -1,4 +1,4 @@
-# Gym Routine
+# Migthy Routine
 
 Phases 1–2 of "gym-routine": the 4-week recomposition routine for Cesar, Mau and Clau, plus the exercise catalog, as an installable offline-capable web app.
 

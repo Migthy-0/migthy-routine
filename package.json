@@ -1,9 +1,9 @@
 {
-  "name": "gym-routine",
+  "name": "migthy-routine",
   "type": "module",
   "version": "0.1.0",
   "private": true,
-  "description": "Gym Routine — Phase 1: the recomp routine faithful 1:1 plus the exercise catalog. Astro + Tailwind v4 + React islands + PWA.",
+  "description": "Migthy Routine — the recomp routine plus the exercise catalog. Astro + Tailwind v4 + React islands + PWA.",
   "engines": {
     "node": ">=22"
   },
