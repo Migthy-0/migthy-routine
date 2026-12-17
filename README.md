@@ -1,0 +1,57 @@
+# Hevy Routine
+
+Phases 1–2 of "mi propio Hevy": the 4-week recomposition routine for Cesar, Mau and Clau, plus the Hevy exercise catalog, as an installable offline-capable web app.
+
+- **Routine** (`/`): rendered from `src/data/routine.json` (currently 6 days, 36 exercises, per-athlete loads). Athlete filter, "done" checks with undo, today's day first. Saved state stays in the browser (`localStorage`: `rutina-hechos`, keyed by block id so a new block starts clean, and `rutina-foco`).
+- **Privacy**: the page carries `noindex, nofollow` and `/robots.txt` disallows everything; the routine data holds no athlete body weights or heights.
+- **Catalog** (`/catalogo/`): the 156 Hevy exercises with search (accent- and case-insensitive), muscle-group filter, shareable URL (`?q=...&g=...`) and a copy-exact-name button.
+- **PWA**: installable, works offline (pages precached; exercise thumbnails cached after first view).
+
+## Stack
+
+Astro 7 · Tailwind CSS v4 · React 19 islands · TypeScript · Vitest · `@vite-pwa/astro` · Lucide icons (`@lucide/astro` in Astro, `lucide-react` in islands; no emojis or hand-drawn SVGs. The PWA icons are rendered from Lucide's `Dumbbell` by `npm run icons`)
+
+## Commands
+
+| Command | Does |
+| --- | --- |
+| `npm install` | Install dependencies |
+| `npm run dev` | Dev server (service worker disabled in dev) |
+| `npm run build` | Production build to `dist/` |
+| `npm run preview` | Serve `dist/` (binds `localhost`, may be IPv6 only) |
+| `npm test` | Run unit and jsdom tests |
+| `npm run routine:import -- <routine.json> [--dry-run]` | Validate a routine file (schema v1 + Hevy catalog + privacy guard) and install it as `src/data/routine.json` |
+| `npm run catalog:check -- <gym-coach/catalogo.json>` | Exit 1 if gym-coach's catalog differs from `src/data/catalog.json` |
+| `npm run extract` | Regenerate `src/data/catalog.json` from `legacy/` (python3 stdlib only; needs the local `legacy/` folder) |
+| `npm run icons` | Regenerate PWA icons in `public/icons/` |
+
+## Data flow
+
+```
+/gym-coach skill ─> routine.json (schema v1) ─> npm run routine:import ─> src/data/routine.json ─> npm run build ─> deploy
+                    validated against src/data/catalog.json (Hevy names) + privacy guard
+```
+
+- The skill produces the structured file described in [`docs/routine-contract.md`](docs/routine-contract.md); the page renders from structured fields (no HTML in the data). `routine:import` writes nothing unless the file is fully valid. Every exercise and alternative must exist in the catalog, the routine's own rule: "No cambies por un ejercicio que no esté en el catálogo de Hevy."
+- `src/data/catalog.json` (156 exercises) came from the Hevy xlsx via `npm run extract`; `npm run catalog:check` keeps it in sync with gym-coach's `catalogo.json`.
+- `scripts/migrate-routine-to-v1.mjs` is the one-off that converted the Phase 1 routine (HTML fragments) to schema v1; `tests/render-parity.test.ts` proves the page still renders the same visible text.
+- A new `block.id` resets everyone's progress (see the contract). `legacy/` holds the original artifacts, is gitignored and stays local.
+
+## Layout
+
+- `src/data/` JSON data (committed): catalog (generated) and routine (installed by `routine:import`)
+- `docs/routine-contract.md` the routine schema, copied into the skill repo
+- `scripts/` import/check CLIs, migration, extractor, icons
+- `src/lib/` pure logic: routine schema validator, formatting, routine state, catalog filter, PWA config (unit-tested, no DOM needed)
+- `src/components/` Astro components (static) and `islands/` (React: day router, athlete filter, done tracker, dialogs, catalog browser)
+- `src/pages/` `index.astro`, `catalogo.astro`
+
+## Roadmap
+
+Priorities chosen for the next phases: **log sets/reps/weight** while training, then **create and edit routines**. Data (exercises, routines, athletes) is already separate from the screens so these plug in without rework. History and charts, and a rest timer, are later candidates.
+
+## Known limits
+
+- Hover styles only apply on hover-capable devices (Tailwind v4 default); the original applied them everywhere.
+- Exercise thumbnails are remote (Hevy's CDN); offline they show only if viewed once while online.
+- The service worker uses `skipWaiting` + `clientsClaim`, so a new deploy takes effect on the next load and the first visit may reload once.
