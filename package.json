@@ -1,0 +1,41 @@
+{
+  "name": "hevy-routine",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mi propio Hevy — Phase 1: the recomp routine faithful 1:1 plus the Hevy exercise catalog. Astro + Tailwind v4 + React islands + PWA.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "test": "vitest run",
+    "icons": "node scripts/generate-icons.mjs",
+    "extract": "python3 scripts/extract_sources.py",
+    "routine:import": "node scripts/routine-import.mjs",
+    "catalog:check": "node scripts/catalog-check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@lucide/astro": "^1.94.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vite-pwa/astro": "^2.0.5",
+    "astro": "^7.5.2",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "jsdom": "^31.3.0",
+    "lucide": "^1.94.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
