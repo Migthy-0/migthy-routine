@@ -1,0 +1,46 @@
+---
+import { BookOpen, Info, ScrollText, X } from '@lucide/astro';
+import { routine } from '../lib/routine';
+
+const { block } = routine;
+const opener =
+  'why-open min-h-[42px] cursor-pointer rounded-xl border border-border bg-surface-2 px-4 py-2.5 text-[.84rem] font-semibold text-text hover:border-accent focus-visible:border-accent focus-visible:outline-none';
+---
+
+<header
+  class="top mx-auto max-w-[900px] border-b border-border px-5 pt-7 pb-[18px] phone:px-4 phone:pt-[22px] phone:pb-3.5 wide:max-w-[1000px]"
+>
+  <span
+    class="eyebrow mb-3 inline-block rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[.72rem] tracking-[.12em] text-accent uppercase"
+    >{block.eyebrow}</span
+  >
+  <h1 class="mb-2 text-[length:clamp(1.4rem,4.5vw,1.9rem)] leading-[1.2] font-bold">{block.title}</h1>
+  <p class="text-[.93rem] text-text-dim">{block.intro}</p>
+  <div class="why-wrap mx-auto mt-3.5 flex max-w-[1000px] flex-wrap gap-2.5">
+    <button type="button" class={opener} aria-haspopup="dialog" aria-controls="por-que-dialog"
+      >{routine.whyTitle}</button
+    >
+    <button type="button" class={`${opener} reglas-open`} aria-haspopup="dialog" aria-controls="reglas-dialog"
+      >{routine.rules.title}</button
+    >
+    <a href="/catalogo" class={`${opener} inline-flex items-center gap-2 no-underline`}
+      ><BookOpen size={16} aria-hidden="true" />Catálogo de ejercicios</a
+    >
+  </div>
+  <dialog id="por-que-dialog" class="why-dialog" aria-labelledby="por-que-title">
+    <form method="dialog" class="why-close-form">
+      <button type="submit" class="why-close" aria-label="Cerrar"><X size={18} aria-hidden="true" /></button>
+    </form>
+    <h2 id="por-que-title">{routine.whyTitle}</h2>
+    <dl class="why">
+      {
+        routine.why.map((item) => (
+          <>
+            <dt>{item.term}</dt>
+            <dd>{item.detail}</dd>
+          </>
+        ))
+      }
+    </dl>
+  </dialog>
+</header>

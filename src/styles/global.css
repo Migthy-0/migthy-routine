@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* Legacy tokens (legacy/index.html :root). */
+@theme {
+  --color-bg: #0e1116;
+  --color-surface: #171c24;
+  --color-surface-2: #1f2630;
+  --color-border: #2c3542;
+  --color-text: #e8edf4;
+  --color-text-dim: #9aa7b8;
+  --color-accent: #22d3ee;
+  --color-accent-2: #a78bfa;
+  --color-warn: #fbbf24;
+  --color-muted: #8b97a8;
+  --color-on-accent: #08222a;
+  --color-cesar: #c4b5fd;
+  --color-mau: #67e8f9;
+  --color-clau: #f9a8d4;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Legacy breakpoints (inclusive max-width, as in the original media queries). */
+@custom-variant wide (@media (min-width: 1000px));
+@custom-variant phone (@media (max-width: 640px));
+@custom-variant xs (@media (max-width: 520px));
+
+:root { color-scheme: dark; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* No-flash guard: set by an inline head script, removed once the initial state is applied. */
+html.boot :is(main, nav.days ul, .toolbar) { visibility: hidden; }
+
+/* Athlete filter: each person sees only their own load. */
+body[data-focus="cesar"] .load:not([data-who="cesar"]),
+body[data-focus="mau"] .load:not([data-who="mau"]),
+body[data-focus="clau"] .load:not([data-who="clau"]) { display: none; }
+body[data-focus] .loads { grid-template-columns: minmax(0, 260px); }
+
+/* With a dialog open, the page behind stays put. */
+html.modal-open, html.modal-open body { overflow: hidden; }
+
+/* Dialogs (their inner HTML for "reglas" is injected raw, so plain CSS). */
+.why-dialog {
+  margin: auto;
+  width: min(560px, calc(100% - 32px));
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: 22px 22px 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+}
+.why-dialog::backdrop { background: rgba(5, 8, 12, .7); backdrop-filter: blur(3px); }
+.why-dialog[open] { animation: why-in .18s ease-out; }
+@keyframes why-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.why-dialog h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 14px; padding-right: 36px; }
+.why-close-form { position: absolute; top: 12px; right: 12px; margin: 0; }
+.why-close {
+  width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--color-border);
+  background: var(--color-surface-2); color: var(--color-text-dim); line-height: 1; cursor: pointer;
+  display: grid; place-items: center; padding: 0;
+}
+.why-close:hover, .why-close:focus-visible { color: var(--color-on-accent); background: var(--color-accent); border-color: var(--color-accent); outline: none; }
+.why { display: grid; grid-template-columns: 104px 1fr; gap: 12px 16px; margin: 0; font-size: .9rem; }
+.why dt { color: var(--color-accent); font-weight: 700; }
+.why dd { margin: 0; color: var(--color-text-dim); }
+@media (max-width: 480px) {
+  .why { grid-template-columns: 1fr; gap: 2px 0; }
+  .why dt { margin-top: 10px; }
+  .why dt:first-of-type { margin-top: 0; }
+  .why dd { color: var(--color-text); }
+}
+.reglas-dialog h3 { font-size: .95rem; font-weight: 700; margin: 18px 0 6px; color: var(--color-accent); }
+.reglas-dialog p, .reglas-dialog li { font-size: .88rem; color: var(--color-text-dim); }
+.reglas-dialog p { margin: 1em 0; }
+.reglas-dialog ul { list-style: disc; padding-left: 20px; margin: 6px 0; }
+.reglas-dialog li { margin-bottom: 6px; }
+.reglas-dialog strong { color: var(--color-text); }
+
+@media print {
+  .who-filter { display: none; }
+  body[data-focus] .load { display: block !important; }
+  body[data-focus] .loads { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  nav.days { display: none; }
+  body { background: #fff; color: #111; }
+  article.ex, .load, .fact { background: #fff; border-color: #bbb; }
+  code.hevy, .tag { color: #111; background: #f2f2f2; }
+  .day-head h2 { color: #111; }
+  .day-num { color: #555; }
+  section.day { break-inside: avoid; }
+}
+/* Same layer as Tailwind's preflight [hidden] rule so this one wins by order: print shows every day and card. */
+@layer base {
+  @media print { [hidden] { display: block !important; } }
+}

@@ -1,0 +1,30 @@
+---
+import { routine } from '../lib/routine';
+import { navLabelText } from '../lib/routine-format';
+
+const link =
+  'inline-block whitespace-nowrap rounded-full border border-border bg-surface-2 px-3.5 py-[7px] text-[.82rem] text-text-dim no-underline ' +
+  'hover:border-accent hover:bg-accent hover:font-bold hover:text-on-accent focus-visible:border-accent focus-visible:bg-accent focus-visible:font-bold focus-visible:text-on-accent focus-visible:outline-none ' +
+  '[&.is-active]:border-accent [&.is-active]:bg-accent [&.is-active]:font-bold [&.is-active]:text-on-accent ' +
+  'phone:flex phone:min-h-[38px] phone:items-center phone:justify-center phone:px-0.5 phone:py-1.5 phone:text-center phone:text-[.74rem] phone:leading-[1.2] phone:whitespace-normal';
+---
+
+<nav
+  class="days sticky top-0 z-10 border-b border-border bg-bg/92 px-5 py-2.5 backdrop-blur-sm phone:px-2.5 phone:py-1.5"
+  aria-label="Días de la rutina"
+>
+  <ul
+    class="mx-auto flex max-w-[900px] list-none gap-2 overflow-x-auto p-0 [scrollbar-width:none] wide:max-w-[1000px] phone:grid phone:grid-cols-6 phone:gap-1 phone:overflow-visible [&::-webkit-scrollbar]:hidden"
+  >
+    {
+      routine.days.map((d) => (
+        <li>
+          <a href={`#${d.id}`} class={link}>
+            <span class="s inline">{d.navShort}</span>
+            <span class="l inline phone:hidden">{navLabelText(d.navLabel)}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

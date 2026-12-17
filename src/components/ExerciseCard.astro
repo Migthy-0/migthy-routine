@@ -1,0 +1,81 @@
+---
+import { Check, RefreshCw } from '@lucide/astro';
+import { exerciseImage, routine } from '../lib/routine';
+import { altParts, formatLoad, imageAlt, restLabel } from '../lib/routine-format';
+import type { Exercise } from '../lib/routine-types';
+
+interface Props {
+  ex: Exercise;
+  num: number;
+}
+const { ex, num } = Astro.props;
+
+const whoColor: Record<string, string> = { cesar: 'text-cesar', mau: 'text-mau', clau: 'text-clau' };
+---
+
+<article class="ex relative mt-3 rounded-[14px] border border-border bg-surface px-4 py-3.5 phone:px-3.5 phone:pb-3">
+  <div class="ex-head flex items-start gap-3">
+    <span
+      class="ex-num mt-0.5 grid size-[26px] flex-none place-items-center rounded-lg border border-border bg-surface-2 text-[.8rem] font-bold text-text-dim"
+      >{num}</span
+    >
+    <div class="ex-body min-w-0 flex-1 after:clear-both after:block after:content-['']">
+      <img
+        class="ex-img float-right mt-10 mr-0 mb-2 ml-3.5 size-24 rounded-[10px] border border-border bg-[#f4f6f9] object-contain p-1 phone:mt-[46px] phone:mb-1.5 phone:ml-2.5 phone:size-[72px] wide:size-28"
+        src={exerciseImage(ex.hevy)}
+        alt={imageAlt(ex.hevy)}
+        loading="lazy"
+        decoding="async"
+        width="264"
+        height="264"
+      />
+      <h3 class="m-0 pr-9 text-base leading-[1.3] font-bold phone:pr-[46px]">{ex.name}</h3>
+      <code
+        class="hevy mt-1.5 inline-block rounded-md border border-accent/22 bg-accent/8 px-[7px] py-0.5 font-mono text-[.76rem] text-accent [word-break:break-word]"
+        >{ex.hevy}</code
+      >
+      <p
+        class="alt mt-[7px] flex flex-wrap items-center gap-x-1.5 text-[.8rem] text-text-dim [&_code]:font-mono [&_code]:text-[.74rem] [&_code]:text-text"
+      >
+        <RefreshCw size={13} aria-hidden="true" class="flex-none" />
+        <span>{altParts(ex).map((p) => ("code" in p ? <code>{p.code}</code> : p.text))}</span>
+      </p>
+      <div class="tags mt-[11px] flex flex-wrap gap-[7px] phone:gap-1.5">
+        <span class="tag tier rounded-[7px] border border-accent-2/35 bg-accent-2/10 px-[9px] py-1 text-[.74rem] text-accent-2">{ex.tier}</span>
+        <span class="tag rounded-[7px] border border-border bg-surface-2 px-[9px] py-1 text-[.74rem] text-text-dim">{ex.sets}</span>
+        <span class="tag rest rounded-[7px] border border-warn/32 bg-warn/10 px-[9px] py-1 text-[.74rem] text-warn">{restLabel(ex.rest)}</span>
+      </div>
+      <div class="loads mt-3 grid grid-cols-3 gap-2 border-t border-dashed border-border pt-3 xs:grid-cols-1">
+        {
+          routine.athletes
+            .filter((a) => ex.loads[a.id])
+            .map((a) => {
+            const who = a.id;
+            const load = formatLoad(ex.loads[a.id]!);
+            return (
+              <div
+                class="load min-w-0 rounded-[10px] border border-border bg-surface-2 px-2.5 py-2 xs:flex xs:items-baseline xs:justify-between xs:gap-2.5"
+                data-who={who}
+              >
+                <span class={`who mb-[3px] block text-[.68rem] tracking-[.06em] uppercase xs:mb-0 ${whoColor[who] ?? 'text-text-dim'}`}>{a.name}</span>
+                <span
+                  class:list={[
+                    'val block text-[.86rem] xs:text-right [&_em]:mt-0.5 [&_em]:block [&_em]:text-[.76rem] [&_em]:font-normal [&_em]:text-text-dim [&_em]:not-italic',
+                    load.cable ? 'cable font-medium' : 'font-semibold',
+                  ]}
+                >
+                  {load.primary}{load.secondary && <em>{load.secondary}</em>}
+                </span>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+  <button
+    type="button"
+    class="done-btn absolute top-3 right-3 grid size-[30px] cursor-pointer place-items-center rounded-lg border border-border bg-surface-2 p-0 text-[.95rem] font-bold text-text-dim hover:border-accent hover:bg-accent hover:text-on-accent focus-visible:border-accent focus-visible:bg-accent focus-visible:text-on-accent focus-visible:outline-none phone:top-2.5 phone:right-2.5 phone:size-[38px] phone:text-[1.05rem]"
+    aria-label={`Marcar como hecho: ${ex.name}`}><Check size={16} strokeWidth={2.5} aria-hidden="true" /></button
+  >
+</article>

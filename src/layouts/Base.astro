@@ -1,0 +1,35 @@
+---
+import '../styles/global.css';
+import { routine } from '../lib/routine';
+
+const THEME_COLOR = '#0e1116';
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = routine.block.pageTitle, description = routine.block.description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content={THEME_COLOR} />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    {import.meta.env.PROD && <script is:inline src="/registerSW.js" />}
+    <script is:inline>document.documentElement.classList.add('boot');</script>
+  </head>
+  <body>
+    <slot />
+    <script>
+      import { boot } from '../lib/boot';
+      boot();
+    </script>
+  </body>
+</html>

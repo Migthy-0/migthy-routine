@@ -1,0 +1,18 @@
+---
+import type { Day } from '../lib/routine-types';
+import ExerciseCard from './ExerciseCard.astro';
+
+interface Props {
+  day: Day;
+}
+const { day } = Astro.props;
+---
+
+<section class="day mt-[34px] scroll-mt-[70px] phone:mt-[26px]" id={day.id}>
+  <div class="day-head flex flex-wrap items-baseline gap-2.5 border-b border-border pb-2.5">
+    <span class="day-num text-[.7rem] font-bold tracking-widest text-accent uppercase">{day.badge}</span>
+    <h2 class="m-0 text-[length:clamp(1.15rem,3.6vw,1.4rem)] font-bold">{day.title}</h2>
+    <p class="day-sub mt-1.5 w-full text-[.86rem] text-text-dim">{day.subtitle}</p>
+  </div>
+  {day.exercises.map((ex, i) => <ExerciseCard ex={ex} num={i + 1} />)}
+</section>
