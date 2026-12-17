@@ -1,0 +1,36 @@
+---
+import { ArrowLeft } from '@lucide/astro';
+import Base from '../layouts/Base.astro';
+import CatalogBrowser from '../components/islands/CatalogBrowser';
+import catalog from '../data/catalog.json';
+---
+
+<Base
+  title="Catálogo de ejercicios · Hevy"
+  description="Los 156 ejercicios del catálogo de Hevy con su nombre exacto, grupo muscular, equipo y cómo buscarlos."
+>
+  <header
+    class="top mx-auto max-w-[900px] border-b border-border px-5 pt-7 pb-[18px] phone:px-4 phone:pt-[22px] phone:pb-3.5 wide:max-w-[1000px]"
+  >
+    <a
+      href="/"
+      class="mb-3 inline-flex items-center gap-1.5 text-[.84rem] font-semibold text-text-dim hover:text-accent focus-visible:text-accent focus-visible:outline-none"
+      ><ArrowLeft size={16} aria-hidden="true" />Rutina</a
+    >
+    <br />
+    <span
+      class="eyebrow mb-3 inline-block rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[.72rem] tracking-[.12em] text-accent uppercase"
+      >Hevy · {catalog.length} ejercicios</span
+    >
+    <h1 class="mb-2 text-[length:clamp(1.4rem,4.5vw,1.9rem)] leading-[1.2] font-bold">Catálogo de ejercicios</h1>
+    <p class="text-[.93rem] text-text-dim">
+      Estos son los nombres exactos de Hevy. La regla de la rutina: no cambiar por un ejercicio fuera de este catálogo.
+    </p>
+  </header>
+  <main class="mx-auto max-w-[900px] px-5 pt-5 pb-[60px] phone:px-3.5 wide:max-w-[1000px]">
+    <CatalogBrowser client:load items={catalog} />
+  </main>
+  <footer class="mx-auto max-w-[900px] px-5 pb-[50px] text-[.76rem] text-muted phone:px-3.5 wide:max-w-[1000px]">
+    Nombres, grupos y términos de búsqueda tal como aparecen en Hevy. Búscalos en la app con los términos indicados.
+  </footer>
+</Base>
