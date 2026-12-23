@@ -33,7 +33,8 @@ export function applyFocus(who: Focus): void {
 
 export function cardKey(card: Element): string {
   const section = card.closest('section.day');
-  const name = card.querySelector('h3')?.textContent ?? '';
+  // A swapped card keeps its original title in data-slot: the slot is the same exercise for the tracker.
+  const name = (card as HTMLElement).dataset.slot ?? card.querySelector('h3')?.textContent ?? '';
   return doneKey(blockId(), section?.id ?? '', name);
 }
 

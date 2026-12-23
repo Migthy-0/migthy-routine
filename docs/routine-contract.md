@@ -9,9 +9,9 @@
 | `schema` | number | Must be `1`. |
 | `block` | object | See below. |
 | `athletes` | `[{id, name}]` | Non-empty. `id` is one of `cesar`, `mau`, `clau` (lowercase, unique); `name` is shown on buttons and loads. Order = order of the load boxes. |
-| `whyTitle` | string | Title of the "why" dialog (button and heading), e.g. `¿Por qué esta rutina?`. |
-| `why` | `[{term, detail}]` | Rows of the "why" dialog (`dt`/`dd`). Plain text. |
-| `rules` | `{title, sections}` | The "Reglas del bloque" dialog. `title` is the button and heading text. |
+| `whyTitle` | string | Title of the "why" notes, e.g. `¿Por qué esta rutina?`. Required, but the page no longer renders it. |
+| `why` | `[{term, detail}]` | Rows of the "why" notes (term and detail). Plain text. Required, not rendered. |
+| `rules` | `{title, sections}` | The "Reglas del bloque" notes. Required, not rendered. |
 | `days` | array | Non-empty. Ids unique, from `lunes martes miercoles jueves viernes sabado`. Rendered in file order. |
 
 ### `block`
@@ -20,7 +20,7 @@
 
 ### `rules.sections[]`
 
-`{heading, paragraphs?: string[], bullets?: string[]}`; at least one of `paragraphs` / `bullets`. Rendered as `h3`, then the paragraphs, then the bullet list. Strings (and `heading`) accept a tiny inline markup: `**bold**` and `*italic*`; everything else is HTML-escaped, so `<` and `&` are shown literally. Raw tags (`<b>`) are rejected.
+`{heading, paragraphs?: string[], bullets?: string[]}`; at least one of `paragraphs` / `bullets`. Not rendered by the page. Strings (and `heading`) may use a tiny inline markup: `**bold**` and `*italic*`. Raw tags (`<b>`) are rejected.
 
 ### `days[]`
 

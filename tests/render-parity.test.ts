@@ -1,11 +1,24 @@
 // S6: the structured data renders exactly the visible texts of the legacy page (golden = old valHtml/altHtml/nav/meta).
 import { describe, expect, it } from 'vitest';
 import golden from './fixtures/legacy-visible.json';
-import { altParts, formatLoad, imageAlt, navLabelText, restLabel, rulesSectionsHtml } from '../src/lib/routine-format';
+import { altParts, formatLoad, imageAlt, navLabelText, restLabel } from '../src/lib/routine-format';
+import type { RuleSection } from '../src/lib/routine-types';
 import { exerciseImage, routine } from '../src/lib/routine';
 
 /** The golden stores " KG" for " kg" so no "<number> kg" text is committed. */
 const kg = (s: string) => s.replaceAll(' KG', ' kg');
+/** The legacy markup of the rules: h3 + p / ul per section, **bold** and *italic*. */
+const inline = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+const rulesAsLegacyHtml = (sections: RuleSection[]) =>
+  sections
+    .map(
+      (s) =>
+        `<h3>${inline(s.heading)}</h3>` +
+        (s.paragraphs ?? []).map((p) => `<p>${inline(p)}</p>`).join('') +
+        (s.bullets ? `<ul>${s.bullets.map((b) => `<li>${inline(b)}</li>`).join('')}</ul>` : ''),
+    )
+    .join('');
 const altText = (ex: (typeof routine.days)[number]['exercises'][number]) =>
   altParts(ex)
     .map((p) => ('code' in p ? p.code : p.text))
@@ -63,14 +76,9 @@ describe('render parity with the legacy page (S6)', () => {
     expect(changed).toBe(2);
   });
 
-  it('why dialog and rules dialog render the legacy content', () => {
+  // No longer rendered; routine.json keeps them for the skill contract, so their content is still pinned.
+  it('why and rules data keep the legacy content', () => {
     expect(routine.why).toEqual(golden.why);
-    expect(rulesSectionsHtml(routine.rules.sections)).toBe(kg(golden.rulesHtml));
-  });
-
-  it('the rules renderer escapes HTML and only turns **bold** and *italic* into tags', () => {
-    expect(rulesSectionsHtml([{ heading: 'A & B', paragraphs: ['x <script>alert(1)</script> **b** *i*'] }])).toBe(
-      '<h3>A &amp; B</h3><p>x &lt;script&gt;alert(1)&lt;/script&gt; <strong>b</strong> <em>i</em></p>',
-    );
+    expect(rulesAsLegacyHtml(routine.rules.sections)).toBe(kg(golden.rulesHtml));
   });
 });

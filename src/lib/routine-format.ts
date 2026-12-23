@@ -1,5 +1,5 @@
 // Pure formatting helpers: structured routine data -> the visible strings of the page. No DOM, no Astro.
-import type { Exercise, Load, RuleSection } from './routine-types';
+import type { Exercise, Load } from './routine-types';
 
 export interface LoadText {
   primary: string;
@@ -49,27 +49,4 @@ export function altParts(ex: Pick<Exercise, 'alternatives' | 'altText'>): AltPar
     else if (piece) parts.push({ text: piece });
   }
   return parts;
-}
-
-export function escapeHtml(s: string): string {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-}
-
-/** Tiny inline markup: **bold** and *italic*. Everything else is HTML-escaped first, so the result is safe. */
-export function inlineMarkup(s: string): string {
-  return escapeHtml(s)
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*(.+?)\*/g, '<em>$1</em>');
-}
-
-/** Body of the "Reglas del bloque" dialog (after the title): h3 + p / ul per section. */
-export function rulesSectionsHtml(sections: RuleSection[]): string {
-  return sections
-    .map(
-      (s) =>
-        `<h3>${inlineMarkup(s.heading)}</h3>` +
-        (s.paragraphs ?? []).map((p) => `<p>${inlineMarkup(p)}</p>`).join('') +
-        (s.bullets ? `<ul>${s.bullets.map((b) => `<li>${inlineMarkup(b)}</li>`).join('')}</ul>` : ''),
-    )
-    .join('');
 }

@@ -6,10 +6,10 @@ import DayNav from '../components/DayNav.astro';
 import Toolbar from '../components/Toolbar.astro';
 import DaySection from '../components/DaySection.astro';
 import Footer from '../components/Footer.astro';
+import CardSwap from '../components/islands/CardSwap';
 import DayRouter from '../components/islands/DayRouter';
 import DialogManager from '../components/islands/DialogManager';
 import { routine } from '../lib/routine';
-import { rulesSectionsHtml } from '../lib/routine-format';
 ---
 
 <Base>
@@ -23,17 +23,14 @@ import { rulesSectionsHtml } from '../lib/routine-format';
     class="mx-auto max-w-[900px] px-5 pt-2 pb-[60px] phone:px-3.5 wide:max-w-[1000px]">
     {routine.days.map((day) => <DaySection day={day} />)}
   </main>
-  <dialog
-    id="reglas-dialog"
-    class="why-dialog reglas-dialog"
-    aria-labelledby="reglas-title"
-  >
-    <form method="dialog" class="why-close-form">
-      <button type="submit" class="why-close" aria-label="Cerrar"><X size={18} aria-hidden="true" /></button>
-    </form>
-    <h2 id="reglas-title">{routine.rules.title}</h2>
-    <Fragment set:html={rulesSectionsHtml(routine.rules.sections)} />
-  </dialog>
   <Footer />
-  <DialogManager client:idle />
+  <dialog id="img-dialog" class="img-dialog" aria-labelledby="img-title">
+    <button type="button" class="dialog-close" aria-label="Cerrar"><X size={18} aria-hidden="true" /></button>
+    <h2 id="img-title"></h2>
+    <code></code>
+    <img alt="" width="264" height="264" />
+  </dialog>
+  <p id="swap-live" class="sr-only" aria-live="polite"></p>
+  <CardSwap client:load />
+  <DialogManager client:load />
 </Base>

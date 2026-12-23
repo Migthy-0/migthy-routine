@@ -2,7 +2,7 @@
 
 Phases 1–2 of "gym-routine": the 4-week recomposition routine for Cesar, Mau and Clau, plus the exercise catalog, as an installable offline-capable web app.
 
-- **Routine** (`/`): rendered from `src/data/routine.json` (currently 6 days, 36 exercises, per-athlete loads). Athlete filter, "done" checks with undo, today's day first. Saved state stays in the browser (`localStorage`: `rutina-hechos`, keyed by block id so a new block starts clean, and `rutina-foco`).
+- **Routine** (`/`): rendered from `src/data/routine.json` (currently 6 days, 36 exercises, per-athlete loads). Athlete filter, "done" checks with undo, today's day first. Tapping a picture enlarges it; the swap button on a card cycles through its alternatives and back to the original (with a dust and nebula effect, skipped under reduced motion). Swaps are not saved, and the original loads stay only as a labelled reference. Saved state stays in the browser (`localStorage`: `rutina-hechos`, keyed by block id so a new block starts clean, and `rutina-foco`).
 - **Privacy**: the page carries `noindex, nofollow` and `/robots.txt` disallows everything; the routine data holds no athlete body weights or heights.
 - **Catalog** (`/catalogo/`): the 156 catalog exercises with search (accent- and case-insensitive), muscle-group filter, shareable URL (`?q=...&g=...`) and a copy-exact-name button.
 - **PWA**: installable, works offline (pages precached; exercise thumbnails cached after first view).
@@ -43,7 +43,7 @@ Astro 7 · Tailwind CSS v4 · React 19 islands · TypeScript · Vitest · `@vite
 - `docs/routine-contract.md` the routine schema, copied into the skill repo
 - `scripts/` import/check CLIs, migration, extractor, icons
 - `src/lib/` pure logic: routine schema validator, formatting, routine state, catalog filter, PWA config (unit-tested, no DOM needed)
-- `src/components/` Astro components (static) and `islands/` (React: day router, athlete filter, done tracker, dialogs, catalog browser)
+- `src/components/` Astro components (static) and `islands/` (React: day router, athlete filter, done tracker, card swap, image dialog, catalog browser)
 - `src/pages/` `index.astro`, `catalogo.astro`
 
 ## Roadmap
@@ -53,5 +53,6 @@ Priorities chosen for the next phases: **log sets/reps/weight** while training, 
 ## Known limits
 
 - Hover styles only apply on hover-capable devices (Tailwind v4 default); the original applied them everywhere.
-- Exercise thumbnails are remote (a remote CDN); offline they show only if viewed once while online.
+- Exercise thumbnails are remote (a remote CDN); offline they show only if viewed once while online. A card whose picture fails to load says "Sin imagen" (the CDN answers 403 for a few).
+- A width change (rotation, window resize) or hiding the tab during the swap effect jumps straight to its end; a height-only change (mobile address bar) does not.
 - The service worker uses `skipWaiting` + `clientsClaim`, so a new deploy takes effect on the next load and the first visit may reload once.
