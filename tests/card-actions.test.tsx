@@ -7,6 +7,8 @@ import CardSwap from '../src/components/islands/CardSwap';
 import DialogManager from '../src/components/islands/DialogManager';
 import DoneTracker from '../src/components/islands/DoneTracker';
 import { cardAlternatives, routine } from '../src/lib/routine';
+import { applyFocus } from '../src/lib/dom';
+import type { Load } from '../src/lib/routine-types';
 import { nextStep } from '../src/lib/swap';
 
 const B = '2026-12-recomp';
@@ -27,7 +29,7 @@ function card(id: string, title: string, hevy: string, alts: Array<[string, stri
 
 let reducedMotion = true;
 
-function fixture() {
+function fixture(extra = '') {
   document.body.innerHTML = `
     <nav class="days"><a href="#martes">Mar</a></nav>
     <div class="who-filter"><button type="button" data-who="cesar">Cesar</button></div>
@@ -39,6 +41,7 @@ function fixture() {
           ['Not In Catalog', ''],
           ['Hip Thrust (Smith Machine)', 'https://img.test/hts.jpg'],
         ])}
+        ${extra}
       </section>
     </main>
     <dialog id="img-dialog"><button type="button" class="dialog-close" aria-label="Cerrar"></button><h2></h2><code></code><img alt=""></dialog>
@@ -260,6 +263,67 @@ describe('swap with the effect (S4)', () => {
     tap('one');
     expect(fx()).toBeNull();
     expect(title('one')).toBe('Bench Press (Dumbbell)');
+  });
+});
+
+describe('loads of the alternatives', () => {
+  const range = (lb: [number, number], kg: [number, number], note?: string): Load => ({ kind: 'range', lb, kg, note });
+  const alts = cardAlternatives({
+    alternatives: ['Hack Squat', 'Lat Pulldown (Cable)', 'Crunch', 'Landmine Row'],
+    altLoads: {
+      'Hack Squat': { cesar: range([180, 220], [82, 100], 'solo <discos>'), mau: range([120, 150], [54, 68]) },
+      'Lat Pulldown (Cable)': {
+        cesar: { kind: 'cable', lb21: [130, 150], kg11: [59, 68] },
+        mau: { kind: 'cable', lb21: [95, 115], kg11: [43, 52] },
+      },
+      Crunch: { cesar: { kind: 'text', primary: 'Peso corporal' }, mau: { kind: 'text', primary: 'Peso corporal' } },
+    },
+  });
+  const rows = ['cesar', 'mau']
+    .map((id) => `<div class="load" data-who="${id}"><span class="who">${id}</span><span class="val font-semibold">original ${id}</span></div>`)
+    .join('');
+  const own = () => {
+    fixture(card('own', 'Sentadilla', 'Full Squat', alts.map(([n]) => [n, ''])).replace(LOADS, rows));
+    el('own').dataset.alts = JSON.stringify(alts);
+  };
+  const vals = () => [...el('own').querySelectorAll('.load .val')].map((v) => v.textContent);
+  const classes = () => q('own', '.load .val').className;
+  const noNotice = () => {
+    expect(el('own').querySelector('.ref-note')).toBeNull();
+    expect(q('own', '.loads').classList.contains('ref')).toBe(false);
+  };
+
+  it('shows each alternative with its own loads, the notice only without them, and restores the original', () => {
+    own();
+    const before = el('own').innerHTML;
+    tap('own');
+    expect(vals()).toEqual(['180–220 lb82–100 kg · solo <discos>', '120–150 lb54–68 kg']);
+    expect(classes()).toBe('val font-semibold');
+    noNotice();
+    tap('own');
+    expect(vals()).toEqual(['2:1 · 130–150 lb1:1 · 59–68 kg', '2:1 · 95–115 lb1:1 · 43–52 kg']);
+    expect(classes()).toBe('val cable font-medium');
+    noNotice();
+    tap('own');
+    expect(vals()).toEqual(['Peso corporal', 'Peso corporal']);
+    expect(classes()).toBe('val font-semibold');
+    noNotice();
+    tap('own');
+    expect(vals()).toEqual(['original cesar', 'original mau']);
+    expect(q('own', '.ref-note').textContent).toBe('Solo referencia: cargas de Sentadilla (original), no de esta alternativa.');
+    expect(q('own', '.loads').classList.contains('ref')).toBe(true);
+    tap('own');
+    expect(el('own').innerHTML).toBe(before);
+  });
+
+  it('the athlete filter applies to a swapped card', () => {
+    own();
+    tap('own');
+    applyFocus('cesar');
+    const shown = [...el('own').querySelectorAll('.load')].filter(
+      (l) => !l.matches('body[data-focus="cesar"] .load:not([data-who="cesar"])'),
+    );
+    expect(shown.map((l) => l.querySelector('.val')!.textContent)).toEqual(['180–220 lb82–100 kg · solo <discos>']);
   });
 });
 

@@ -1,8 +1,9 @@
 // Cycles a server-rendered card through its alternatives and back to the original. Swaps are not persisted.
 import { cardImage } from './card-image';
+import { loadStyle, type LoadText } from './routine-format';
 
-/** [catalog name, image URL or ''], as ExerciseCard.astro puts them in data-alts. */
-export type Alternative = [name: string, image: string];
+/** [catalog name, image URL or '', its formatted loads by athlete id], as ExerciseCard.astro puts them in data-alts. */
+export type Alternative = [name: string, image: string, loads?: Record<string, LoadText>];
 
 /** 0 is the original, 1..count the alternatives. */
 export const nextStep = (step: number, count: number): number => (step + 1) % (count + 1);
@@ -36,8 +37,19 @@ function element(tag: string, className: string, ...content: Array<Node | string
   return el;
 }
 
+/** The alternative's own loads in the server-rendered rows: the validator gives it the same athletes. */
+function showLoads(rows: HTMLElement, loads: Record<string, LoadText>): void {
+  rows.querySelectorAll<HTMLElement>('.load').forEach((row) => {
+    const { primary, secondary, cable } = loads[row.dataset.who!];
+    const val = row.querySelector<HTMLElement>('.val')!;
+    val.classList.remove(...loadStyle(!cable).split(' '));
+    val.classList.add(...loadStyle(cable).split(' '));
+    val.replaceChildren(primary, ...(secondary ? [element('em', '', secondary)] : []));
+  });
+}
+
 function showAlternative(card: HTMLElement, { step, title, hevy, alts }: SwapState): void {
-  const [name, image] = alts[step - 1];
+  const [name, image, own] = alts[step - 1];
   const next = alts[step]?.[0];
   const $ = (selector: string) => card.querySelector<HTMLElement>(selector)!;
 
@@ -46,10 +58,13 @@ function showAlternative(card: HTMLElement, { step, title, hevy, alts }: SwapSta
   $('.img-btn, .no-img').replaceWith(cardImage(name, image));
 
   const loads = $('.loads');
-  loads.classList.add('ref');
-  loads.prepend(
-    element('p', 'ref-note', element('strong', '', 'Solo referencia:'), ` cargas de ${title} (original), no de esta alternativa.`),
-  );
+  if (own) showLoads(loads, own);
+  else {
+    loads.classList.add('ref');
+    loads.prepend(
+      element('p', 'ref-note', element('strong', '', 'Solo referencia:'), ` cargas de ${title} (original), no de esta alternativa.`),
+    );
+  }
 
   $('p.alt').replaceChildren(next ? 'Siguiente: ' : 'Volver al original: ', element('code', '', next ?? hevy));
   $('.swap-btn').setAttribute('aria-label', next ? `Cambiar a la alternativa ${next}` : `Volver al ejercicio original ${hevy}`);

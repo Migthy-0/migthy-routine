@@ -152,6 +152,46 @@
                 43
               ]
             }
+          },
+          "altLoads": {
+            "Bench Press (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  65,
+                  75
+                ],
+                "kg": [
+                  29,
+                  34
+                ],
+                "perHand": true
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  45,
+                  55
+                ],
+                "kg": [
+                  20,
+                  25
+                ],
+                "perHand": true
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  35
+                ],
+                "kg": [
+                  14,
+                  16
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -202,6 +242,78 @@
               ],
               "perHand": true
             }
+          },
+          "altLoads": {
+            "Bench Press (Smith Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  135,
+                  155
+                ],
+                "kg": [
+                  61,
+                  70
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  95,
+                  115
+                ],
+                "kg": [
+                  43,
+                  52
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  55,
+                  70
+                ],
+                "kg": [
+                  25,
+                  32
+                ]
+              }
+            },
+            "Chest Press (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  130,
+                  150
+                ],
+                "kg": [
+                  59,
+                  68
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  90,
+                  110
+                ],
+                "kg": [
+                  41,
+                  50
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  50,
+                  65
+                ],
+                "kg": [
+                  23,
+                  29
+                ]
+              }
+            }
           }
         },
         {
@@ -247,6 +359,46 @@
                 32
               ]
             }
+          },
+          "altLoads": {
+            "Shoulder Press (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  45,
+                  55
+                ],
+                "kg": [
+                  20,
+                  25
+                ],
+                "perHand": true
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  40
+                ],
+                "kg": [
+                  14,
+                  18
+                ],
+                "perHand": true
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  15,
+                  20
+                ],
+                "kg": [
+                  7,
+                  9
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -291,6 +443,46 @@
                 20,
                 27
               ]
+            }
+          },
+          "altLoads": {
+            "Chest Fly (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  35
+                ],
+                "kg": [
+                  14,
+                  16
+                ],
+                "perHand": true
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  20,
+                  25
+                ],
+                "kg": [
+                  9,
+                  11
+                ],
+                "perHand": true
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  10,
+                  15
+                ],
+                "kg": [
+                  5,
+                  7
+                ],
+                "perHand": true
+              }
             }
           }
         },
@@ -340,6 +532,43 @@
               ],
               "perHand": true
             }
+          },
+          "altLoads": {
+            "Lateral Raise (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  25
+                ],
+                "kg11": [
+                  9,
+                  11
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  15,
+                  20
+                ],
+                "kg11": [
+                  7,
+                  9
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  10,
+                  15
+                ],
+                "kg11": [
+                  5,
+                  7
+                ]
+              }
+            }
           }
         },
         {
@@ -385,6 +614,46 @@
                 18
               ]
             }
+          },
+          "altLoads": {
+            "Single Arm Triceps Pushdown (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  25,
+                  30
+                ],
+                "kg11": [
+                  11,
+                  14
+                ],
+                "note": "por brazo"
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  25
+                ],
+                "kg11": [
+                  9,
+                  11
+                ],
+                "note": "por brazo"
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  10,
+                  15
+                ],
+                "kg11": [
+                  5,
+                  7
+                ],
+                "note": "por brazo"
+              }
+            }
           }
         }
       ]
@@ -421,6 +690,22 @@
               "kind": "text",
               "primary": "Asistida −60 lb",
               "secondary": "bajar asistencia cada semana"
+            }
+          },
+          "altLoads": {
+            "Pull Up (Assisted)": {
+              "cesar": {
+                "kind": "text",
+                "primary": "Asistida −20 a −30 lb"
+              },
+              "mau": {
+                "kind": "text",
+                "primary": "Asistida −40 lb"
+              },
+              "clau": {
+                "kind": "text",
+                "primary": "Asistida −60 lb"
+              }
             }
           }
         },
@@ -467,6 +752,46 @@
                 20
               ]
             }
+          },
+          "altLoads": {
+            "Landmine Row": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  90,
+                  110
+                ],
+                "kg": [
+                  41,
+                  50
+                ],
+                "note": "discos, sin barra"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  65,
+                  80
+                ],
+                "kg": [
+                  29,
+                  36
+                ],
+                "note": "discos, sin barra"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  35,
+                  45
+                ],
+                "kg": [
+                  16,
+                  20
+                ],
+                "note": "discos, sin barra"
+              }
+            }
           }
         },
         {
@@ -512,6 +837,43 @@
                 18
               ]
             }
+          },
+          "altLoads": {
+            "Lat Pulldown (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  130,
+                  150
+                ],
+                "kg11": [
+                  59,
+                  68
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  95,
+                  115
+                ],
+                "kg11": [
+                  43,
+                  52
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  60,
+                  75
+                ],
+                "kg11": [
+                  27,
+                  34
+                ]
+              }
+            }
           }
         },
         {
@@ -556,6 +918,46 @@
                 9,
                 14
               ]
+            }
+          },
+          "altLoads": {
+            "Rear Delt Reverse Fly (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  10,
+                  15
+                ],
+                "kg11": [
+                  5,
+                  7
+                ],
+                "note": "por lado"
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  7.5,
+                  12.5
+                ],
+                "kg11": [
+                  3,
+                  6
+                ],
+                "note": "por lado"
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  5,
+                  7.5
+                ],
+                "kg11": [
+                  2,
+                  3
+                ],
+                "note": "por lado"
+              }
             }
           }
         },
@@ -605,6 +1007,43 @@
               ],
               "perHand": true
             }
+          },
+          "altLoads": {
+            "Bicep Curl (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  50,
+                  60
+                ],
+                "kg11": [
+                  23,
+                  27
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  35,
+                  45
+                ],
+                "kg11": [
+                  16,
+                  20
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  30
+                ],
+                "kg11": [
+                  9,
+                  14
+                ]
+              }
+            }
           }
         },
         {
@@ -652,6 +1091,43 @@
                 7
               ],
               "perHand": true
+            }
+          },
+          "altLoads": {
+            "Hammer Curl (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  45,
+                  55
+                ],
+                "kg11": [
+                  20,
+                  25
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  30,
+                  40
+                ],
+                "kg11": [
+                  14,
+                  18
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  25
+                ],
+                "kg11": [
+                  9,
+                  11
+                ]
+              }
             }
           }
         }
@@ -708,6 +1184,46 @@
                 52
               ]
             }
+          },
+          "altLoads": {
+            "Hack Squat": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  180,
+                  220
+                ],
+                "kg": [
+                  82,
+                  100
+                ],
+                "note": "en máquina, solo discos"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  120,
+                  150
+                ],
+                "kg": [
+                  54,
+                  68
+                ],
+                "note": "en máquina, solo discos"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  70,
+                  90
+                ],
+                "kg": [
+                  32,
+                  41
+                ],
+                "note": "en máquina, solo discos"
+              }
+            }
           }
         },
         {
@@ -752,6 +1268,43 @@
                 64,
                 82
               ]
+            }
+          },
+          "altLoads": {
+            "Leg Press Horizontal (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  220,
+                  260
+                ],
+                "kg": [
+                  100,
+                  118
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  160,
+                  190
+                ],
+                "kg": [
+                  73,
+                  86
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  100,
+                  130
+                ],
+                "kg": [
+                  45,
+                  59
+                ]
+              }
             }
           }
         },
@@ -799,6 +1352,81 @@
                 57
               ]
             }
+          },
+          "altLoads": {
+            "Hip Thrust (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  80,
+                  100
+                ],
+                "kg": [
+                  36,
+                  45
+                ],
+                "note": "a dos piernas"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  60,
+                  75
+                ],
+                "kg": [
+                  27,
+                  34
+                ],
+                "note": "a dos piernas"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  40,
+                  50
+                ],
+                "kg": [
+                  18,
+                  23
+                ],
+                "note": "a dos piernas"
+              }
+            },
+            "Hip Thrust (Smith Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  175,
+                  215
+                ],
+                "kg": [
+                  79,
+                  98
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  125,
+                  155
+                ],
+                "kg": [
+                  57,
+                  70
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  85,
+                  115
+                ],
+                "kg": [
+                  39,
+                  52
+                ]
+              }
+            }
           }
         },
         {
@@ -843,6 +1471,46 @@
                 20,
                 27
               ]
+            }
+          },
+          "altLoads": {
+            "Single Leg Extensions": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  50,
+                  60
+                ],
+                "kg": [
+                  23,
+                  27
+                ],
+                "note": "por pierna"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  35,
+                  45
+                ],
+                "kg": [
+                  16,
+                  20
+                ],
+                "note": "por pierna"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  20,
+                  25
+                ],
+                "kg": [
+                  9,
+                  11
+                ],
+                "note": "por pierna"
+              }
             }
           }
         },
@@ -889,6 +1557,43 @@
                 11
               ]
             }
+          },
+          "altLoads": {
+            "Glute Kickback (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  70,
+                  90
+                ],
+                "kg": [
+                  32,
+                  41
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  50,
+                  65
+                ],
+                "kg": [
+                  23,
+                  29
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  40
+                ],
+                "kg": [
+                  14,
+                  18
+                ]
+              }
+            }
           }
         },
         {
@@ -933,6 +1638,43 @@
                 32,
                 45
               ]
+            }
+          },
+          "altLoads": {
+            "Seated Calf Raise": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  120,
+                  150
+                ],
+                "kg": [
+                  54,
+                  68
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  90,
+                  110
+                ],
+                "kg": [
+                  41,
+                  50
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  50,
+                  70
+                ],
+                "kg": [
+                  23,
+                  32
+                ]
+              }
             }
           }
         }
@@ -989,6 +1731,46 @@
                 43
               ]
             }
+          },
+          "altLoads": {
+            "Bench Press (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  65,
+                  75
+                ],
+                "kg": [
+                  29,
+                  34
+                ],
+                "perHand": true
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  45,
+                  55
+                ],
+                "kg": [
+                  20,
+                  25
+                ],
+                "perHand": true
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  35
+                ],
+                "kg": [
+                  14,
+                  16
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -1034,6 +1816,43 @@
                 34
               ]
             }
+          },
+          "altLoads": {
+            "Lat Pulldown (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  130,
+                  150
+                ],
+                "kg11": [
+                  59,
+                  68
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  95,
+                  115
+                ],
+                "kg11": [
+                  43,
+                  52
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  60,
+                  75
+                ],
+                "kg11": [
+                  27,
+                  34
+                ]
+              }
+            }
           }
         },
         {
@@ -1060,6 +1879,46 @@
               "kind": "text",
               "primary": "Peso corporal",
               "secondary": "cuerpo vertical, rodillas flexionadas"
+            }
+          },
+          "altLoads": {
+            "Landmine Row": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  90,
+                  110
+                ],
+                "kg": [
+                  41,
+                  50
+                ],
+                "note": "discos, sin barra"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  65,
+                  80
+                ],
+                "kg": [
+                  29,
+                  36
+                ],
+                "note": "discos, sin barra"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  35,
+                  45
+                ],
+                "kg": [
+                  16,
+                  20
+                ],
+                "note": "discos, sin barra"
+              }
             }
           }
         },
@@ -1109,6 +1968,46 @@
               ],
               "perHand": true
             }
+          },
+          "altLoads": {
+            "Shoulder Press (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  45,
+                  55
+                ],
+                "kg": [
+                  20,
+                  25
+                ],
+                "perHand": true
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  40
+                ],
+                "kg": [
+                  14,
+                  18
+                ],
+                "perHand": true
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  15,
+                  20
+                ],
+                "kg": [
+                  7,
+                  9
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -1154,6 +2053,43 @@
                 7
               ]
             }
+          },
+          "altLoads": {
+            "Lateral Raise (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  40,
+                  50
+                ],
+                "kg": [
+                  18,
+                  23
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  40
+                ],
+                "kg": [
+                  14,
+                  18
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  15,
+                  20
+                ],
+                "kg": [
+                  7,
+                  9
+                ]
+              }
+            }
           }
         },
         {
@@ -1198,6 +2134,43 @@
                 14,
                 18
               ]
+            }
+          },
+          "altLoads": {
+            "Triceps Extension (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  50,
+                  60
+                ],
+                "kg11": [
+                  23,
+                  27
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  35,
+                  45
+                ],
+                "kg11": [
+                  16,
+                  20
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  30
+                ],
+                "kg11": [
+                  9,
+                  14
+                ]
+              }
             }
           }
         }
@@ -1254,6 +2227,46 @@
                 18
               ]
             }
+          },
+          "altLoads": {
+            "Hip Thrust (Smith Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  60,
+                  70
+                ],
+                "kg": [
+                  27,
+                  32
+                ],
+                "note": "a una pierna"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  45,
+                  55
+                ],
+                "kg": [
+                  20,
+                  25
+                ],
+                "note": "a una pierna"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  40
+                ],
+                "kg": [
+                  14,
+                  18
+                ],
+                "note": "a una pierna"
+              }
+            }
           }
         },
         {
@@ -1299,6 +2312,43 @@
                 23
               ]
             }
+          },
+          "altLoads": {
+            "Seated Leg Curl (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  80,
+                  100
+                ],
+                "kg": [
+                  36,
+                  45
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  60,
+                  70
+                ],
+                "kg": [
+                  27,
+                  32
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  35,
+                  45
+                ],
+                "kg": [
+                  16,
+                  20
+                ]
+              }
+            }
           }
         },
         {
@@ -1337,6 +2387,43 @@
                 5,
                 7
               ]
+            }
+          },
+          "altLoads": {
+            "Back Extension (Machine)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  120,
+                  150
+                ],
+                "kg": [
+                  54,
+                  68
+                ]
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  90,
+                  110
+                ],
+                "kg": [
+                  41,
+                  50
+                ]
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  50,
+                  70
+                ],
+                "kg": [
+                  23,
+                  32
+                ]
+              }
             }
           }
         },
@@ -1383,6 +2470,46 @@
                 20
               ]
             }
+          },
+          "altLoads": {
+            "Standing Leg Curls": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  35,
+                  45
+                ],
+                "kg": [
+                  16,
+                  20
+                ],
+                "note": "por pierna"
+              },
+              "mau": {
+                "kind": "range",
+                "lb": [
+                  25,
+                  35
+                ],
+                "kg": [
+                  11,
+                  16
+                ],
+                "note": "por pierna"
+              },
+              "clau": {
+                "kind": "range",
+                "lb": [
+                  15,
+                  20
+                ],
+                "kg": [
+                  7,
+                  9
+                ],
+                "note": "por pierna"
+              }
+            }
           }
         },
         {
@@ -1427,6 +2554,43 @@
                 14,
                 18
               ]
+            }
+          },
+          "altLoads": {
+            "Standing Cable Glute Kickbacks": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  30,
+                  40
+                ],
+                "kg11": [
+                  14,
+                  18
+                ]
+              },
+              "mau": {
+                "kind": "cable",
+                "lb21": [
+                  20,
+                  30
+                ],
+                "kg11": [
+                  9,
+                  14
+                ]
+              },
+              "clau": {
+                "kind": "cable",
+                "lb21": [
+                  15,
+                  25
+                ],
+                "kg11": [
+                  7,
+                  11
+                ]
+              }
             }
           }
         },
@@ -1473,6 +2637,22 @@
                 32
               ]
             }
+          },
+          "altLoads": {
+            "Standing Calf Raise": {
+              "cesar": {
+                "kind": "text",
+                "primary": "Peso corporal"
+              },
+              "mau": {
+                "kind": "text",
+                "primary": "Peso corporal"
+              },
+              "clau": {
+                "kind": "text",
+                "primary": "Peso corporal"
+              }
+            }
           }
         }
       ]
@@ -1507,6 +2687,22 @@
               ],
               "note": "estimado, ajusta"
             }
+          },
+          "altLoads": {
+            "Preacher Curl (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  25,
+                  30
+                ],
+                "kg": [
+                  11,
+                  14
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -1523,6 +2719,21 @@
               "kind": "text",
               "primary": "25–30 lb por mano",
               "secondary": "11–14 kg"
+            }
+          },
+          "altLoads": {
+            "Hammer Curl (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  45,
+                  55
+                ],
+                "kg11": [
+                  20,
+                  25
+                ]
+              }
             }
           }
         },
@@ -1548,6 +2759,22 @@
               ],
               "note": "estimado, ajusta"
             }
+          },
+          "altLoads": {
+            "Bicep Curl (Dumbbell)": {
+              "cesar": {
+                "kind": "range",
+                "lb": [
+                  30,
+                  35
+                ],
+                "kg": [
+                  14,
+                  16
+                ],
+                "perHand": true
+              }
+            }
           }
         },
         {
@@ -1564,6 +2791,21 @@
               "kind": "text",
               "primary": "20–25 lb por mano",
               "secondary": "9–11 kg"
+            }
+          },
+          "altLoads": {
+            "Bicep Curl (Cable)": {
+              "cesar": {
+                "kind": "cable",
+                "lb21": [
+                  50,
+                  60
+                ],
+                "kg11": [
+                  23,
+                  27
+                ]
+              }
             }
           }
         },
@@ -1589,6 +2831,14 @@
               ],
               "note": "estimado, ajusta"
             }
+          },
+          "altLoads": {
+            "Crunch": {
+              "cesar": {
+                "kind": "text",
+                "primary": "Peso corporal"
+              }
+            }
           }
         },
         {
@@ -1605,6 +2855,14 @@
               "kind": "text",
               "primary": "Peso corporal",
               "secondary": "sin carga extra"
+            }
+          },
+          "altLoads": {
+            "Crunch": {
+              "cesar": {
+                "kind": "text",
+                "primary": "Peso corporal"
+              }
             }
           }
         }

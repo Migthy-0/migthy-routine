@@ -1,7 +1,7 @@
 ---
 import { Check, RefreshCw } from '@lucide/astro';
 import { cardAlternatives, exerciseImage, routine } from '../lib/routine';
-import { altParts, formatLoad, imageAlt, restLabel } from '../lib/routine-format';
+import { altParts, formatLoad, imageAlt, loadStyle, restLabel } from '../lib/routine-format';
 import type { Exercise } from '../lib/routine-types';
 
 interface Props {
@@ -60,7 +60,7 @@ const whoColor: Record<string, string> = { cesar: 'text-cesar', mau: 'text-mau',
               <span
                 class:list={[
                   'val flex min-w-0 flex-wrap items-baseline justify-end gap-x-2 text-right text-[.86rem] [&_em]:text-[.76rem] [&_em]:font-normal [&_em]:text-text-dim [&_em]:not-italic',
-                  load.cable ? 'cable font-medium' : 'font-semibold',
+                  loadStyle(load.cable),
                 ]}
               >
                 {load.primary}{load.secondary && <em>{load.secondary}</em>}

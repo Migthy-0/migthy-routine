@@ -135,7 +135,7 @@ export function validateRoutine(data, catalogNames) {
       d.exercises.forEach((ex, j) => {
         const ep = `${p}.exercises[${j}]`;
         if (!isObj(ex)) return err(ep, 'must be an object');
-        checkKeys(ex, ep, ['name', 'hevy', 'alternatives', 'altText', 'tier', 'sets', 'rest', 'loads']);
+        checkKeys(ex, ep, ['name', 'hevy', 'alternatives', 'altText', 'tier', 'sets', 'rest', 'loads', 'altLoads']);
         for (const k of ['name', 'tier', 'sets']) str(ex, k, ep);
         if (isStr(ex.name)) {
           if (seenNames.has(ex.name)) err(`${ep}.name`, `duplicate exercise name ${q(ex.name)} in day ${q(d.id)}`);
@@ -161,6 +161,7 @@ export function validateRoutine(data, catalogNames) {
           }
         }
         checkLoads(ex.loads, `${ep}.loads`, d.id);
+        if (ex.altLoads !== undefined) checkAltLoads(ex, `${ep}.altLoads`);
       });
     });
   }
@@ -174,6 +175,31 @@ export function validateRoutine(data, catalogNames) {
       for (const id of athleteIds) if (!(id in loads)) err(path, `missing load for athlete ${q(id)}`);
     }
     for (const k of keys) if (athleteIds.includes(k)) checkLoad(loads[k], `${path}.${k}`);
+  }
+
+  function checkAltLoads({ altLoads, alternatives, loads }, path) {
+    if (!isObj(altLoads)) return err(path, 'must be an object keyed by alternative name');
+    for (const [name, byAthlete] of Object.entries(altLoads)) {
+      const p = `${path}.${name}`;
+      if (!Array.isArray(alternatives) || !alternatives.includes(name)) err(p, 'is not in this exercise\'s "alternatives"');
+      if (!isObj(byAthlete)) {
+        err(p, 'must be an object keyed by athlete id');
+        continue;
+      }
+      const known = [];
+      for (const [id, load] of Object.entries(byAthlete)) {
+        if (!athleteIds.includes(id)) err(`${p}.${id}`, 'unknown athlete id (not in athletes)');
+        else {
+          known.push(id);
+          checkLoad(load, `${p}.${id}`);
+        }
+      }
+      if (!isObj(loads)) continue;
+      const want = athleteIds.filter((id) => id in loads);
+      if (known.length !== want.length || !want.every((id) => known.includes(id))) {
+        err(p, `must have the same athletes as "loads" (${want.join(', ')})`);
+      }
+    }
   }
 
   function checkLoad(load, path) {

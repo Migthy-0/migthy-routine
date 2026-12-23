@@ -29,6 +29,9 @@ export function formatLoad(load: Load): LoadText {
   }
 }
 
+/** Classes of the value of a load row; the card (server) and the swap (client) set the same ones. */
+export const loadStyle = (cable: boolean) => (cable ? 'cable font-medium' : 'font-semibold');
+
 export const restLabel = (rest: string) => `Descanso ${rest}`;
 export const navLabelText = (navLabel: string) => ` · ${navLabel}`;
 export const imageAlt = (hevy: string) => `Ejemplo de ${hevy}`;

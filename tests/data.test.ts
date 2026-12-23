@@ -48,6 +48,13 @@ describe('routine (P5, S4, S6)', () => {
     }
   });
 
+  it('has loads for every alternative', () => {
+    const missing = routine.days.flatMap((d) =>
+      d.exercises.flatMap((ex: any) => ex.alternatives.filter((a: string) => !ex.altLoads?.[a]).map((a: string) => `${d.id} ${ex.hevy} -> ${a}`)),
+    );
+    expect(missing).toEqual([]);
+  });
+
   it('preserves verbatim anchors from the source page', () => {
     expect(routine.block.pageTitle).toBe('Rutina de Recomposición · 5 días | Migthy Routine');
     expect(routine.why).toHaveLength(6);

@@ -38,6 +38,29 @@
 | `sets` | Free text tag, e.g. `4 × 8–10`. |
 | `rest` | Strict `M:SS` (`2:15`, `0:45`). Displayed as `Descanso 2:15`. |
 | `loads` | Object keyed by athlete id. Weekdays (`lunes`…`viernes`) must carry **every** athlete listed in `athletes`; `sabado` may carry a subset (at least one). Keys not in `athletes` are errors. |
+| `altLoads` | Optional. Loads of the alternatives: `{ "<alternative name>": { "<athlete id>": Load } }`. See below. |
+
+### `altLoads`
+
+A swapped card shows the alternative's own loads, formatted like `loads`. Without them it keeps the original's loads, labelled "Solo referencia".
+
+- Every key must be one of the exercise's `alternatives`. An alternative may be left out.
+- Each entry carries exactly the athletes of the exercise's `loads` (on `sabado`, the same subset).
+- Each value is a load of any kind below, with the same checks. A note goes in each athlete's load.
+
+```json
+"alternatives": ["Bench Press (Dumbbell)"],
+"loads": {
+  "cesar": { "kind": "range", "lb": [185, 205], "kg": [84, 93] },
+  "mau": { "kind": "range", "lb": [135, 155], "kg": [61, 70] }
+},
+"altLoads": {
+  "Bench Press (Dumbbell)": {
+    "cesar": { "kind": "range", "lb": [65, 75], "kg": [29, 34], "perHand": true },
+    "mau": { "kind": "range", "lb": [45, 55], "kg": [20, 25], "perHand": true }
+  }
+}
+```
 
 ## Load kinds
 
@@ -110,6 +133,13 @@ The browser remembers finished exercises under `<block.id>|<day id>|<exercise na
           "name": "Press de banca con barra",
           "hevy": "Bench Press (Barbell)",
           "alternatives": ["Bench Press (Dumbbell)"],
+          "altLoads": {
+            "Bench Press (Dumbbell)": {
+              "cesar": { "kind": "range", "lb": [65, 75], "kg": [29, 34], "perHand": true },
+              "mau": { "kind": "range", "lb": [45, 55], "kg": [20, 25], "perHand": true },
+              "clau": { "kind": "range", "lb": [30, 35], "kg": [14, 16], "perHand": true }
+            }
+          },
           "tier": "Demanda máxima · básico pesado",
           "sets": "4 × 8–10",
           "rest": "2:15",

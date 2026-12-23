@@ -32,6 +32,8 @@ export interface Exercise {
   sets: string;
   rest: string;
   loads: Partial<Record<AthleteId, Load>>;
+  /** Loads per alternative name, for the same athletes as `loads`. An alternative may be missing. */
+  altLoads?: Record<string, Partial<Record<AthleteId, Load>>>;
 }
 
 export interface Day {

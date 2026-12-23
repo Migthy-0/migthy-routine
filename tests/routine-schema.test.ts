@@ -184,6 +184,55 @@ describe('validateRoutine', () => {
     expect(check((r) => (r.days[0].exercises[0].extra = 1))).toEqual(['days[0].exercises[0].extra: unknown field']);
   });
 
+  describe('altLoads', () => {
+    const ex = 'days[0].exercises[0]';
+    const alt = 'Bench Press (Dumbbell)';
+    const loads = () => ({
+      cesar: { kind: 'range', lb: [65, 75], kg: [29, 34], perHand: true, note: 'por mano' },
+      mau: { kind: 'text', primary: 'Peso corporal' },
+    });
+    const withAlt = (altLoads: unknown) => check((r) => (r.days[0].exercises[0].altLoads = altLoads));
+
+    it('is optional and accepts loads per alternative, leaving others out', () => {
+      expect(withAlt({})).toEqual([]);
+      expect(withAlt({ [alt]: loads() })).toEqual([]);
+      expect(
+        check((r) => {
+          r.days[0].exercises[0].alternatives.push('Chest Press (Machine)');
+          r.days[0].exercises[0].altLoads = { 'Chest Press (Machine)': loads() };
+        }),
+      ).toEqual([]);
+      // sabado: same subset as the exercise's own loads.
+      expect(check((r) => (r.days[1].exercises[0].altLoads = { [alt]: { cesar: loads().cesar } }))).toEqual([]);
+    });
+
+    it('rejects a key that is not one of the alternatives', () => {
+      expect(withAlt({ 'Chest Press (Machine)': loads() })).toEqual([
+        `${ex}.altLoads.Chest Press (Machine): is not in this exercise's "alternatives"`,
+      ]);
+    });
+
+    it('rejects unknown athletes, invalid loads and non-objects', () => {
+      expect(withAlt({ [alt]: { ...loads(), clau: { kind: 'text', primary: 'x' } } })).toEqual([
+        `${ex}.altLoads.${alt}.clau: unknown athlete id (not in athletes)`,
+      ]);
+      expect(withAlt({ [alt]: { ...loads(), mau: { kind: 'range', lb: [75, 65], kg: [29, 34] } } })).toEqual([
+        `${ex}.altLoads.${alt}.mau.lb: min must be <= max`,
+      ]);
+      expect(withAlt([])).toEqual([`${ex}.altLoads: must be an object keyed by alternative name`]);
+      expect(withAlt({ [alt]: null })).toEqual([`${ex}.altLoads.${alt}: must be an object keyed by athlete id`]);
+    });
+
+    it('rejects athletes that differ from those in "loads"', () => {
+      expect(withAlt({ [alt]: { cesar: loads().cesar } })).toEqual([
+        `${ex}.altLoads.${alt}: must have the same athletes as "loads" (cesar, mau)`,
+      ]);
+      expect(check((r) => (r.days[1].exercises[0].altLoads = { [alt]: loads() }))).toEqual([
+        `days[1].exercises[0].altLoads.${alt}: must have the same athletes as "loads" (cesar)`,
+      ]);
+    });
+  });
+
   it('validates altText placeholders (one per alternative, in order)', () => {
     const withAlts = (altText: string) =>
       check((r) => {
