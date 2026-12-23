@@ -14,14 +14,22 @@ export const FOCUS_KEY = 'rutina-foco';
 export type DoneMap = Record<string, unknown>;
 export type StorageLike = Pick<Storage, 'getItem' | 'setItem'>;
 
-/** Today's day id from Date#getDay(): Mon..Sat map to their section, weekend falls back to lunes. */
-export function todayId(dow: number): DayId {
-  return dow >= 1 && dow <= 6 ? DAY_IDS[dow - 1] : 'lunes';
+/** The day id of Date#getDay(): Mon..Sat have one, Sunday has none. */
+export function todayId(dow: number): DayId | undefined {
+  return DAY_IDS[dow - 1];
 }
 
-/** A hash/id that names a day is kept; anything else resolves to today. */
-export function resolveDay(candidate: string, today: DayId): DayId {
-  return (DAY_IDS as readonly string[]).includes(candidate) ? (candidate as DayId) : today;
+/**
+ * The section to show: a candidate (hash) naming a day of the block wins; otherwise today, or else the next
+ * upcoming day of the block, wrapping over the week. `blockDays` are the day ids present on the page.
+ */
+export function resolveDay(candidate: string, dow: number, blockDays: readonly string[]): string {
+  if (blockDays.includes(candidate)) return candidate;
+  for (let ahead = 0; ahead < 7; ahead++) {
+    const id = todayId((dow + ahead) % 7);
+    if (id && blockDays.includes(id)) return id;
+  }
+  return '';
 }
 
 /** `allowed` = the athlete ids present on the page; anything else (or 'todos') resolves to 'todos'. */

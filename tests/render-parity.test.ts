@@ -1,9 +1,13 @@
 // S6: the structured data renders exactly the visible texts of the legacy page (golden = old valHtml/altHtml/nav/meta).
 import { describe, expect, it } from 'vitest';
 import golden from './fixtures/legacy-visible.json';
+import december from './fixtures/routine-2026-12-recomp.json';
 import { altParts, formatLoad, imageAlt, navLabelText, restLabel } from '../src/lib/routine-format';
-import type { RuleSection } from '../src/lib/routine-types';
-import { exerciseImage, routine } from '../src/lib/routine';
+import type { Routine, RuleSection } from '../src/lib/routine-types';
+import { exerciseImage } from '../src/lib/routine';
+
+// The legacy page is the December block, so parity is checked on its frozen copy, not on the installed one.
+const routine = december as unknown as Routine;
 
 /** The golden stores " KG" for " kg" so no "<number> kg" text is committed. */
 const kg = (s: string) => s.replaceAll(' KG', ' kg');

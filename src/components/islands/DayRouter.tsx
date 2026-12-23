@@ -1,16 +1,17 @@
 import { useEffect } from 'react';
-import { applyDay, markToday, scrollToTop } from '../../lib/dom';
+import { applyDay, blockDays, markToday, scrollToTop } from '../../lib/dom';
 import { resolveDay, todayId } from '../../lib/routine-state';
 
 /** Day router over the server-rendered nav + sections. Renders nothing itself. */
 export default function DayRouter() {
   useEffect(() => {
-    const today = todayId(new Date().getDay());
+    const dow = new Date().getDay();
+    const days = blockDays();
     const show = (id: string) => {
-      applyDay(resolveDay(id, today));
+      applyDay(resolveDay(id, dow, days));
       scrollToTop();
     };
-    markToday(today);
+    markToday(todayId(dow));
 
     const cleanups: Array<() => void> = [];
     document.querySelectorAll<HTMLAnchorElement>('nav.days a').forEach((a) => {

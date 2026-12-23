@@ -1,11 +1,11 @@
 // Applies the persisted/initial state before the islands hydrate, so the page never flashes wrong content.
-import { applyDay, applyFocus, athleteIds, blockId, syncDoneCards } from './dom';
-import { doneCount, getStorage, readDone, readFocus, resolveDay, todayId } from './routine-state';
+import { applyDay, applyFocus, athleteIds, blockDays, blockId, syncDoneCards } from './dom';
+import { doneCount, getStorage, readDone, readFocus, resolveDay } from './routine-state';
 
 export function boot(): void {
   try {
     const storage = getStorage();
-    applyDay(resolveDay(location.hash.slice(1), todayId(new Date().getDay())));
+    applyDay(resolveDay(location.hash.slice(1), new Date().getDay(), blockDays()));
     applyFocus(readFocus(storage, athleteIds()));
     const done = readDone(storage);
     syncDoneCards(done);

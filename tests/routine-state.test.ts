@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  DAY_IDS,
   DONE_KEY,
   FOCUS_KEY,
   doneCount,
@@ -39,17 +40,23 @@ describe('P1 day router logic', () => {
   it('maps Mon..Sat to their section id', () => {
     expect([1, 2, 3, 4, 5, 6].map(todayId)).toEqual(['lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado']);
   });
-  it('falls back to lunes on Sunday (0) and 7', () => {
-    expect(todayId(0)).toBe('lunes');
-    expect(todayId(7)).toBe('lunes');
+  it('has no today on Sunday (0) or 7', () => {
+    expect(todayId(0)).toBeUndefined();
+    expect(todayId(7)).toBeUndefined();
   });
-  it('keeps a valid hash', () => {
-    expect(resolveDay('jueves', 'lunes')).toBe('jueves');
+  it('keeps a hash naming a day of the block', () => {
+    expect(resolveDay('jueves', 1, DAY_IDS)).toBe('jueves');
   });
   it('resolves an invalid or empty hash to today', () => {
-    expect(resolveDay('nope', 'martes')).toBe('martes');
-    expect(resolveDay('', 'martes')).toBe('martes');
-    expect(resolveDay('domingo', 'lunes')).toBe('lunes');
+    expect(resolveDay('nope', 2, DAY_IDS)).toBe('martes');
+    expect(resolveDay('', 2, DAY_IDS)).toBe('martes');
+    expect(resolveDay('domingo', 1, DAY_IDS)).toBe('lunes');
+  });
+  it('resolves a day the block lacks to its next upcoming day, wrapping over the week', () => {
+    const days = ['lunes', 'martes', 'viernes'];
+    expect(resolveDay('', 3, days)).toBe('viernes');
+    expect(resolveDay('jueves', 6, days)).toBe('lunes');
+    expect(resolveDay('', 0, days)).toBe('lunes');
   });
 });
 

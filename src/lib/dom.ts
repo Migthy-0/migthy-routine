@@ -1,8 +1,15 @@
 // DOM helpers shared by the boot script and the islands. They operate on the server-rendered markup.
-import { doneKey, isDone, type DayId, type DoneMap, type Focus } from './routine-state';
+import { doneKey, isDone, type DoneMap, type Focus } from './routine-state';
 
-export function applyDay(id: DayId): void {
-  document.querySelectorAll<HTMLElement>('main > section[id]').forEach((s) => {
+const daySections = () => document.querySelectorAll<HTMLElement>('main > section[id]');
+
+/** The block's day ids, as server-rendered. */
+export function blockDays(): string[] {
+  return Array.from(daySections(), (s) => s.id);
+}
+
+export function applyDay(id: string): void {
+  daySections().forEach((s) => {
     s.hidden = s.id !== id;
   });
   document.querySelectorAll<HTMLAnchorElement>('nav.days a').forEach((a) => {
@@ -13,7 +20,7 @@ export function applyDay(id: DayId): void {
   });
 }
 
-export function markToday(today: DayId): void {
+export function markToday(today: string | undefined): void {
   document.querySelectorAll<HTMLAnchorElement>('nav.days a').forEach((a) => {
     if (a.getAttribute('href') === `#${today}`) a.classList.add('is-today');
   });
