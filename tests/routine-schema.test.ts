@@ -123,11 +123,22 @@ describe('validateRoutine', () => {
     ).toEqual(['days[0].exercises[1].name: duplicate exercise name "Press de banca con barra" in day "lunes"']);
   });
 
+  const idError = 'block.id: must be "YYYY-MM-<slug>" in lowercase with month 01-12, like "2026-12-recomp" (the site shows that month)';
+
+  it('requires the month in block.id, which the site shows', () => {
+    for (const ok of ['2026-01-recomp', '2026-09-fuerza', '2031-10-a', '2027-12-full-body-2']) {
+      expect(check((r) => (r.block.id = ok)), ok).toEqual([]);
+    }
+    const tooLong = `2026-12-${'a'.repeat(57)}`;
+    for (const bad of ['recomp', '2026-recomp', '2026-00-recomp', '2026-13-recomp', '2026-1-recomp', '2026-12', '2026-12-', '26-12-recomp', tooLong]) {
+      expect(check((r) => (r.block.id = bad)), bad).toEqual([idError]);
+    }
+    expect(check((r) => (r.block.id = tooLong.slice(0, 64)))).toEqual([]);
+  });
+
   it('validates block.id as a slug and the athlete list', () => {
     for (const bad of ['2026 12', 'Recomp', 'a_b', '-x', '']) {
-      expect(check((r) => (r.block.id = bad))).toEqual([
-        'block.id: must be a lowercase slug like "2026-12-recomp"',
-      ]);
+      expect(check((r) => (r.block.id = bad))).toEqual([idError]);
     }
     expect(check((r) => (r.athletes[0].id = 'Cesar'))[0]).toMatch(/^athletes\[0\]\.id: must be one of cesar, mau, clau/);
     expect(check((r) => r.athletes.push({ id: 'mau', name: 'Mau' }))).toContain('athletes[2].id: duplicate athlete id "mau"');

@@ -1,7 +1,7 @@
 {
   "name": "migthy-routine",
   "type": "module",
-  "version": "0.1.0",
+  "version": "1.3.0",
   "private": true,
   "description": "Migthy Routine — the recomp routine plus the exercise catalog. Astro + Tailwind v4 + React islands + PWA.",
   "engines": {

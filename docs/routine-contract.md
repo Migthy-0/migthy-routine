@@ -16,7 +16,7 @@
 
 ### `block`
 
-`id` (stable slug `^[a-z0-9]+(-[a-z0-9]+)*$`, max 64, e.g. `2026-12-recomp`), `eyebrow` (small badge), `title` (the h1), `intro` (paragraph under it), `pageTitle` (`<title>`), `description` (meta description), `footer`. All strings non-empty.
+`id` (stable `YYYY-MM-<slug>` with month `01`–`12`: `^\d{4}-(0[1-9]|1[0-2])(-[a-z0-9]+)+$`, max 64, e.g. `2026-12-recomp`; the site shows that month in the header, `dic 2026`), `eyebrow` (small badge), `title` (the h1), `intro` (paragraph under it), `pageTitle` (`<title>`), `description` (meta description), `footer`. All strings non-empty.
 
 ### `rules.sections[]`
 

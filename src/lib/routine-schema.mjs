@@ -7,7 +7,8 @@ export const DAY_IDS = ['lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sa
 export const KG_PER_LB = 0.4536;
 export const KG_TOLERANCE = 1.5;
 
-const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+// block.id carries the block's month (the site shows it in the header).
+const BLOCK_ID = /^\d{4}-(0[1-9]|1[0-2])(-[a-z0-9]+)+$/;
 const REST = /^\d{1,2}:[0-5]\d$/;
 const RAW_HTML = /<[a-zA-Z/!]/;
 
@@ -65,8 +66,8 @@ export function validateRoutine(data, catalogNames) {
     const b = data.block;
     checkKeys(b, 'block', ['id', 'eyebrow', 'title', 'intro', 'pageTitle', 'description', 'footer']);
     for (const k of ['eyebrow', 'title', 'intro', 'pageTitle', 'description', 'footer']) str(b, k, 'block');
-    if (typeof b.id !== 'string' || !SLUG.test(b.id) || b.id.length > 64) {
-      err('block.id', 'must be a lowercase slug like "2026-12-recomp"');
+    if (typeof b.id !== 'string' || !BLOCK_ID.test(b.id) || b.id.length > 64) {
+      err('block.id', 'must be "YYYY-MM-<slug>" in lowercase with month 01-12, like "2026-12-recomp" (the site shows that month)');
     }
   }
 

@@ -38,6 +38,12 @@ Astro 7 · Tailwind CSS v4 · React 19 islands · TypeScript · Vitest · `@vite
 - Publishing a new block needs no test edits: tests of the installed `src/data/routine.json` check only the contract, and tests that need the December content read the frozen `tests/fixtures/routine-2026-12-recomp.json` (do not update it when you import).
 - A new `block.id` resets everyone's progress (see the contract). `legacy/` holds the original artifacts, is gitignored and stays local.
 
+## Versioning
+
+The header shows `v1.3.0 | dic 2026`: the code version (`version` in `package.json`, the only source) and the month of the installed routine (from its `block.id`).
+
+Bump the version when the code changes: **major** when the site changes radically, **minor** for a new feature, **patch** for a fix. Publishing a new monthly routine does not bump it; only the month changes.
+
 ## Layout
 
 - `src/data/` JSON data (committed): catalog (generated) and routine (installed by `routine:import`)

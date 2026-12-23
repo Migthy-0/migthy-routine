@@ -1,5 +1,5 @@
 ---
-import { routine } from '../lib/routine';
+import { headerVersion, routine } from '../lib/routine';
 
 const { block } = routine;
 ---
@@ -7,10 +7,20 @@ const { block } = routine;
 <header
   class="top mx-auto max-w-[900px] border-b border-border px-5 pt-7 pb-[18px] phone:px-4 phone:pt-[22px] phone:pb-3.5 wide:max-w-[1000px]"
 >
-  <span
-    class="eyebrow mb-3 inline-block rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[.72rem] tracking-[.12em] text-accent uppercase"
-    >{block.eyebrow}</span
-  >
+  <div class="mb-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+    <span
+      class="eyebrow inline-block rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[.72rem] tracking-[.12em] text-accent uppercase"
+      >{block.eyebrow}</span
+    >
+    <p class="text-[.8rem] whitespace-nowrap text-text-dim">
+      <span class="flex items-center gap-2" aria-hidden="true">
+        <span>{headerVersion.version}</span>
+        <span class="h-3 w-px bg-muted/60"></span>
+        <span>{headerVersion.month}</span>
+      </span>
+      <span class="sr-only">{headerVersion.spoken}</span>
+    </p>
+  </div>
   <h1 class="mb-2 text-[length:clamp(1.4rem,4.5vw,1.9rem)] leading-[1.2] font-bold">{block.title}</h1>
   <p class="text-[.93rem] text-text-dim">{block.intro}</p>
 </header>

@@ -1,11 +1,16 @@
 // Typed access to the installed routine and catalog for server-rendered components.
+import { version } from '../../package.json';
 import catalogData from '../data/catalog.json';
 import routineData from '../data/routine.json';
 import { formatLoad } from './routine-format';
 import type { Exercise, Routine } from './routine-types';
 import type { Alternative } from './swap';
+import { versionLabel } from './version-label';
 
 export const routine = routineData as unknown as Routine;
+
+/** Code version (package.json) and block month shown in the header. Build time only. */
+export const headerVersion = versionLabel(version, routine.block.id);
 
 const imageByName = new Map(catalogData.map((e) => [e.name, e.imageUrl]));
 
