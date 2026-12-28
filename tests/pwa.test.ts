@@ -51,7 +51,7 @@ describe('thumbnail runtime caching', () => {
   });
 
   it('matches a real thumbnail URL from the catalog', () => {
-    for (const e of catalog) expect(test(e.imageUrl), e.imageUrl).toBe(true);
+    for (const e of catalog.filter((e) => e.imageUrl)) expect(test(e.imageUrl), e.imageUrl).toBe(true);
   });
 
   it('does not match other origins or paths', () => {
@@ -64,7 +64,8 @@ describe('thumbnail runtime caching', () => {
 
   it('accepts opaque responses and bounds expiration', () => {
     expect(rule.options?.cacheableResponse?.statuses).toEqual([0, 200]);
-    expect(rule.options?.expiration?.maxEntries).toBe(300);
+    expect(rule.options?.expiration?.maxEntries).toBe(600);
+    expect(rule.options?.expiration?.maxEntries).toBeGreaterThan(catalog.length);
     expect(rule.options?.expiration?.maxAgeSeconds).toBe(30 * 24 * 60 * 60);
   });
 });

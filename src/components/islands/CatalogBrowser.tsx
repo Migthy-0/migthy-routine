@@ -111,15 +111,22 @@ export default function CatalogBrowser({ items }: Props) {
           {results.map((item) => (
             <li key={item.name} className="contents">
               <article className="flex min-w-0 flex-col rounded-[14px] border border-border bg-surface p-3.5">
-                <img
-                  className="mb-3 aspect-square w-full rounded-[10px] border border-border bg-[#f4f6f9] object-contain p-1"
-                  src={item.imageUrl}
-                  alt={`Ejemplo de ${item.name}`}
-                  loading="lazy"
-                  decoding="async"
-                  width={264}
-                  height={264}
-                />
+                {item.imageUrl ? (
+                  <img
+                    className="mb-3 aspect-square w-full rounded-[10px] border border-border bg-[#f4f6f9] object-contain p-1"
+                    src={item.imageUrl}
+                    alt={`Ejemplo de ${item.name}`}
+                    loading="lazy"
+                    decoding="async"
+                    width={264}
+                    height={264}
+                  />
+                ) : (
+                  // .no-img is unlayered CSS with the routine card's fixed size, hence the ! overrides.
+                  <span className="no-img mb-3 aspect-square h-auto! w-full!" role="img" aria-label={`Sin imagen de ${item.name}`}>
+                    Sin imagen
+                  </span>
+                )}
                 <code className="hevy inline-block self-start rounded-md border border-accent/22 bg-accent/8 px-[7px] py-0.5 font-mono text-[.8rem] text-accent [word-break:break-word]">
                   {item.name}
                 </code>
@@ -129,7 +136,7 @@ export default function CatalogBrowser({ items }: Props) {
                   </span>
                 </p>
                 <p className="mt-2 text-[.8rem] text-text-dim">Equipo: {item.equipment}</p>
-                <p className="mt-1 text-[.8rem] text-text-dim">Términos de búsqueda: {item.searchTerms}</p>
+                {item.searchTerms && <p className="mt-1 text-[.8rem] text-text-dim">Términos de búsqueda: {item.searchTerms}</p>}
                 <CopyButton name={item.name} />
               </article>
             </li>

@@ -92,7 +92,7 @@ describe('catalog-check CLI (S8)', () => {
   it('exits 0 when the catalogs are identical', () => {
     const r = run('catalog-check.mjs', write('cat-ok.json', asGymCoach()));
     expect(r.code).toBe(0);
-    expect(r.out).toContain('catalogs identical (156 exercises)');
+    expect(r.out).toContain('catalogs identical (442 exercises)');
   });
 
   it('reports every difference (field, missing, extra) and exits 1', () => {

@@ -70,8 +70,8 @@ describe('parseQuery / buildQuery', () => {
 describe('real catalog', () => {
   it('"bicep" without accent finds Bíceps-group items', () => {
     const res = filterCatalog(catalog, { query: 'bicep', group: 'all' });
-    expect(res.length).toBeGreaterThanOrEqual(27);
-    expect(res.filter((i) => i.muscleGroup === 'Bíceps')).toHaveLength(27);
+    expect(res.length).toBeGreaterThanOrEqual(33);
+    expect(res.filter((i) => i.muscleGroup === 'Bíceps')).toHaveLength(33);
     expect(filterCatalog(catalog, { query: 'BÍCEPS', group: 'all' })).toEqual(res.filter((i) => normalize(i.name + i.searchTerms + i.muscleGroup).includes('biceps')));
   });
   it('"curl femoral" finds only hamstring-group curls', () => {
@@ -81,7 +81,7 @@ describe('real catalog', () => {
   });
   it('group counts sum to total', () => {
     const [all, ...rest] = groupCounts(catalog);
-    expect(all).toEqual({ group: 'all', label: 'Todos', count: 156 });
-    expect(rest.reduce((n, g) => n + g.count, 0)).toBe(156);
+    expect(all).toEqual({ group: 'all', label: 'Todos', count: 442 });
+    expect(rest.reduce((n, g) => n + g.count, 0)).toBe(442);
   });
 });

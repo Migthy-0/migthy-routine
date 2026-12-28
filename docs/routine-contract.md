@@ -31,7 +31,7 @@
 | Field | Rule |
 | --- | --- |
 | `name` | Spanish title (the card's h3). Unique per day. It is part of the "done" key. |
-| `hevy` | Exact exercise catalog name (`src/data/catalog.json`, 156 exercises). Case and punctuation matter. The thumbnail comes from the catalog. |
+| `hevy` | Exact exercise catalog name (`src/data/catalog.json`, 442 exercises). Case and punctuation matter. The thumbnail comes from the catalog. |
 | `alternatives` | Non-empty array of exact catalog names, each different from `hevy`. |
 | `altText` | Optional. Overrides the line `Alternativa: A · también B` with your own sentence using one placeholder per alternative, in order: `"Alternativa: {1} con banco a 30° · última opción: {2}"`. |
 | `tier` | Free text tag, e.g. `Demanda máxima · básico pesado`. |

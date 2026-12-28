@@ -287,9 +287,14 @@ def extract_routine() -> dict:
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     catalog = extract_catalog()
+    # The xlsx only holds the original exercises: keep the ones added to catalog.json since (the Hevy list).
+    target = OUT / "catalog.json"
+    if target.exists():
+        names = {e["name"] for e in catalog}
+        catalog += [e for e in json.loads(target.read_text(encoding="utf-8")) if e["name"] not in names]
     # routine.json is no longer extracted: it is the schema-v1 contract file (see docs/routine-contract.md),
     # produced by the gym-coach skill and installed with `npm run routine:import`.
-    (OUT / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    target.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"catalog: {len(catalog)} exercises, {len({e['muscleGroup'] for e in catalog})} muscle groups")
 
 

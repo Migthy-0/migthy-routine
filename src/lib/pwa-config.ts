@@ -31,7 +31,7 @@ export const runtimeCaching = [
     options: {
       cacheName: thumbnailsCacheName,
       cacheableResponse: { statuses: [0, 200] },
-      expiration: { maxEntries: 300, maxAgeSeconds: 30 * 24 * 60 * 60 },
+      expiration: { maxEntries: 600, maxAgeSeconds: 30 * 24 * 60 * 60 },
     },
   },
 ];

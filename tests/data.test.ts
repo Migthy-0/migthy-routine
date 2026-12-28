@@ -8,14 +8,18 @@ const catalogNames = new Set(catalog.map((e) => e.name));
 const exercisesOf = (r: { days: Array<{ exercises: any[] }> }) => r.days.flatMap((d) => d.exercises);
 
 describe('catalog (S4, P6)', () => {
-  it('has the 156 exercises of the xlsx in 16 muscle groups', () => {
-    expect(catalog).toHaveLength(156);
-    expect(new Set(catalog.map((e) => e.muscleGroup)).size).toBe(16);
+  it('has 442 exercises (156 from the xlsx, 286 from the Hevy list) in 19 muscle groups', () => {
+    expect(catalog).toHaveLength(442);
+    const groups = new Set(catalog.map((e) => e.muscleGroup));
+    expect(groups.size).toBe(19);
+    for (const g of ['Cardio', 'Cuerpo completo', 'Otros']) expect(groups.has(g), g).toBe(true);
+    for (const g of ['Dorsales', 'Espalda alta', 'Espalda baja', 'Isquiotibiales']) expect(groups.has(g), g).toBe(false);
   });
 
   it('keeps names unique and every image URL an https catalog thumbnail', () => {
     expect(catalogNames.size).toBe(catalog.length);
-    for (const e of catalog) {
+    expect(catalog.filter((e) => !e.imageUrl).map((e) => e.name)).toEqual(['Climbing', 'Snowboarding']);
+    for (const e of catalog.filter((e) => e.imageUrl)) {
       expect(e.imageUrl).toMatch(/^https:\/\/pump-app\.s3\.eu-west-2\.amazonaws\.com\/exercise-thumbnails\//);
     }
   });
